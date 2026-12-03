@@ -1,0 +1,24 @@
+{
+  "number": 1,
+  "name": "Shoelace · 主按钮的指向、按住和松开",
+  "component": "按钮",
+  "action": "指针进入左侧主按钮，按住，再松开、移出；快速掠过，随后点右边禁用按钮。",
+  "before": "两枚按钮保持原位，右侧禁用样本较浅，计数为 0。",
+  "after": "按住时左键色块由亮蓝回到深蓝，业务计数仍为 0。",
+  "restored": "松开后计数变为 1，移出后底色回到初态。右边禁用按钮不增加计数。",
+  "transfer": "绘制高频命令的指向和按压时，把反馈限制在原有命中区内；激活结果沿用业务自身的确认。",
+  "boundary": "固定版本官方部件在本地宿主运行，配色属于明亮主题的 primary 变体。录制未连接业务后端。",
+  "id": "button",
+  "url": "https://shoelace.style/components/button",
+  "source": "Shoelace 2.20.1 官方发行组件，本地取样宿主",
+  "category": "交互与动效",
+  "pageType": "工具界面控件",
+  "observedDate": "2026-12-03",
+  "access": "固定版本 npm 发行包，本地 HTTP 服务，Edge 桌面实测",
+  "extraEvidence": [
+    {
+      "file": "during.png",
+      "caption": "指针进入后的起始帧，左下输入记录与右下页面时钟可对照。"
+    }
+  ]
+}

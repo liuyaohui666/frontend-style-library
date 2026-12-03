@@ -1,0 +1,50 @@
+{
+  "url": "https://getbootstrap.com/docs/5.3/components/accordion/",
+  "version": "5.3.9",
+  "reducedMotion": true,
+  "before": {
+    "trigger": "false",
+    "panel": {
+      "display": "none",
+      "opacity": "1",
+      "duration": "0s",
+      "height": 0
+    },
+    "surface": null,
+    "backdrop": null,
+    "arrowDuration": "0s",
+    "nextHeaderY": 346.5,
+    "active": "BODY",
+    "focusAtTrigger": false
+  },
+  "open": {
+    "trigger": "true",
+    "panel": {
+      "display": "block",
+      "opacity": "1",
+      "duration": "0s",
+      "height": 80
+    },
+    "surface": null,
+    "backdrop": null,
+    "arrowDuration": "0s",
+    "nextHeaderY": 426.5,
+    "active": "BUTTON",
+    "focusAtTrigger": true
+  },
+  "closed": {
+    "trigger": "false",
+    "panel": {
+      "display": "none",
+      "opacity": "1",
+      "duration": "0s",
+      "height": 0
+    },
+    "surface": null,
+    "backdrop": null,
+    "arrowDuration": "0s",
+    "nextHeaderY": 346.5,
+    "active": "BUTTON",
+    "focusAtTrigger": true
+  }
+}

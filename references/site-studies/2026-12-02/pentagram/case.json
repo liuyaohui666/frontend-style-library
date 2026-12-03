@@ -1,0 +1,52 @@
+{
+  "id": "pentagram",
+  "name": "Pentagram",
+  "url": "https://www.pentagram.com/work",
+  "scene": "设计工作室与作品集",
+  "pageType": "工作室官网／作品索引",
+  "visual": [
+    "非等宽图墙",
+    "大幅留白",
+    "背景虚化"
+  ],
+  "component": "句子中的作品类型选择器",
+  "interaction": [
+    "点击",
+    "悬停预览",
+    "关闭"
+  ],
+  "composition": "白色作品页用细小的站点导航和项目说明衬托图像。窄图与宽图共用一条上边线，下滚后图组的列宽和数量变化。视口底部有一句很小的筛选语。",
+  "action": "在 Work 页点击下方「We design Everything for Everyone」中的 Everything，再把指针移到 Books，最后点击浮层外的留白。",
+  "before": "页底的 Everything 和 Everyone 嵌在一句话里，作品图占据大部分画面。",
+  "after": "原作品页变模糊，浅灰面板列出设计类别。指针停在 Books 时，标签上方出现书籍实例预览。",
+  "restored": "点击浮层外留白，选项与实例预览消失，作品列表重新成为焦点。",
+  "transfer": "当两类筛选条件有自然的语言关系时，可把它们嵌入一句可读短语。实例预览帮助访客理解专业类别。",
+  "boundary": "需要同时查看多组选中条件、计数或频繁改筛选时，持续可见的筛选栏更易操作。悬停预览和点选后的结果分别留图。",
+  "prompt": "句式筛选是让你更容易理解「做什么／为谁做」，还是让你第一次浏览时难以发现入口？",
+  "overviewCaption": "点击 Books 后进入 Books 类别页。左侧标题和页底筛选语同步更新，右侧用一段介绍解释这个类别，下面出现书籍项目。",
+  "browser": "Microsoft Edge 158.0.4370.45",
+  "viewport": "1360 × 860",
+  "observedDate": "2026-12-02",
+  "overviewUrl": "https://www.pentagram.com/books",
+  "siteDecision": {
+    "decision": "局部保留",
+    "scope": "图一的白底横向文字导航，以及图二的黑色衬线品牌字标。"
+  },
+  "status": "局部保留",
+  "userQuote": "第二个，保留图一图二；",
+  "userFeedback": [
+    {
+      "figure": 1,
+      "decision": "保留",
+      "label": "白底横向文字导航。Work 用深色字标出当前栏目，其余短标签与小号搜索图标在同一行。",
+      "image": "feedback/01-text-navigation.png"
+    },
+    {
+      "figure": 2,
+      "decision": "保留",
+      "label": "黑色衬线品牌字标。紧凑的字形和白底留白让品牌名可以独立呈现。",
+      "image": "feedback/02-wordmark.png"
+    }
+  ],
+  "captured": "2026-12-02"
+}

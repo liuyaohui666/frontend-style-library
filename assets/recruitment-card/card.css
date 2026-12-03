@@ -1,0 +1,123 @@
+.recruitment-card {
+  box-sizing: border-box;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: min(100%, 294px);
+  min-height: 318px;
+  padding: 39px 35px 39px 40px;
+  border-radius: 16px;
+  background: var(--card-surface, #fff);
+  color: var(--card-ink, #191919);
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+}
+
+.recruitment-card::before,
+.recruitment-card::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.recruitment-card::before {
+  inset: 35px 8px auto auto;
+  width: 110px;
+  height: 82px;
+  background: var(--recruitment-card-icon, url("book.png")) center / contain no-repeat;
+  opacity: var(--card-icon-opacity, 1);
+}
+
+.recruitment-card::after {
+  inset: 0 auto auto 0;
+  width: 159px;
+  height: 159px;
+  border-bottom-right-radius: 100%;
+  background: rgb(255 255 255 / 10%);
+  opacity: var(--card-arc-opacity, 0);
+}
+
+.recruitment-card__title,
+.recruitment-card__subtitle,
+.recruitment-card__description {
+  margin: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.recruitment-card__title {
+  font-size: 31.8px;
+  line-height: 40px;
+  font-weight: 500;
+  -webkit-text-stroke: .45px;
+}
+
+.recruitment-card__subtitle {
+  margin-top: 48px;
+  font-size: 19.9px;
+  line-height: 28px;
+  font-weight: 500;
+  -webkit-text-stroke: .3px;
+}
+
+.recruitment-card__description {
+  margin: 12px 0 24px;
+  font-size: 12px;
+  line-height: 20px;
+  font-weight: 400;
+}
+
+.recruitment-card__action {
+  display: inline-grid;
+  place-items: center;
+  box-sizing: border-box;
+  min-width: min(143px, 100%);
+  max-width: 100%;
+  min-height: 48px;
+  margin-top: auto;
+  padding: 0 16px;
+  border: 2px solid currentColor;
+  border-radius: 24px;
+  background: transparent;
+  color: var(--card-action-ink, var(--recruitment-card-accent, #0052d9));
+  text-decoration: none;
+  text-align: center;
+  overflow-wrap: anywhere;
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 500;
+  -webkit-text-stroke: .25px;
+  cursor: pointer;
+}
+
+.recruitment-card:has(:focus-visible) {
+  --card-surface: var(--recruitment-card-accent, #0052d9);
+  --card-ink: white;
+  --card-action-ink: white;
+  --card-arc-opacity: 1;
+  --card-icon-opacity: 0;
+  box-shadow: 0 4px 20px rgb(0 0 0 / 16%);
+}
+
+.recruitment-card__action:focus-visible {
+  background: rgb(255 255 255 / 30%);
+  outline: 2px solid white;
+  outline-offset: 3px;
+}
+
+@media (hover: hover) {
+  .recruitment-card:hover {
+    --card-surface: var(--recruitment-card-accent, #0052d9);
+    --card-ink: white;
+    --card-action-ink: white;
+    --card-arc-opacity: 1;
+    --card-icon-opacity: 0;
+    box-shadow: 0 4px 20px rgb(0 0 0 / 16%);
+  }
+
+  .recruitment-card__action:hover { background: rgb(255 255 255 / 30%); }
+}

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>箱号复核</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; color: #172a27; background: #f8faf7; font: 16px/1.55 "Microsoft YaHei", system-ui, sans-serif }
+  main { max-width: 820px; padding: clamp(28px, 7vw, 78px) 22px; margin: auto }
+  h1 { margin: 0 0 26px; font-size: clamp(32px, 5vw, 48px); letter-spacing: -.04em }
+  form { padding: 22px 0; border-block: 2px solid #244a40 }
+  label { display: block; margin-bottom: 9px; font-weight: 700 }
+  .entry, header { display: flex; align-items: center; gap: 10px }
+  input, button { color: inherit; font: inherit }
+  input { flex: 1; min-width: 0; height: 54px; border: 1px solid #768880; border-radius: 3px; padding: 0 12px; background: white; font: 21px/1.2 Consolas, monospace }
+  button { border: 1px solid #8a9991; border-radius: 3px; background: transparent; padding: 7px 13px; cursor: pointer }
+  button:enabled:hover { background: #e2ebe4 }
+  button:enabled:active { background: #cfddcf }
+  .submit { align-self: stretch; background: #205844; border-color: #205844; color: white; font-weight: 700; min-width: 90px }
+  .submit:enabled:hover { background: #194835 }
+  .submit:enabled:active { background: #103425 }
+  :focus-visible { outline: 3px solid #267459; outline-offset: 3px }
+  button:disabled { color: #707c75; border-color: #c7d0c9; cursor: default }
+  #feedback { margin: 13px 0 0; color: #325a4d; font-size: 15px; overflow-wrap: anywhere }
+  #feedback[data-warning] { color: #91400c; font-weight: 650 }
+  header { justify-content: space-between; flex-wrap: wrap; margin: 26px 0 10px }
+  h2 { margin: 0; font-size: 21px } h2 small { font-size: 15px; color: #50635a; font-weight: 400; margin-left: 8px }
+  ol { padding: 0; list-style: none; margin: 0 }
+  li { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 12px 6px; border-bottom: 1px solid #cdd6cf }
+  li strong, time { font-family: Consolas, monospace; overflow-wrap: anywhere }
+  time { white-space: nowrap; color: #536259; font-size: .875rem }
+  #empty { color: #56675c; border-top: 1px solid #cdd6cf; padding-top: 18px }
+</style>
+<main>
+  <h1>箱号复核</h1>
+  <form id="entry">
+    <label for="box">下一箱箱号</label>
+    <div class="entry">
+      <input id="box" autofocus autocomplete="off" spellcheck="false" autocapitalize="off" aria-describedby="feedback" placeholder="例如 BX-00418">
+      <button class="submit" type="submit">登记 ↵</button>
+    </div>
+    <p id="feedback" role="status" aria-atomic="true">输入或扫描箱号，按回车登记。</p>
+  </form>
+  <section aria-labelledby="history">
+    <header>
+      <h2 id="history">最近登记 <small>累计 <b id="count">0</b> 箱</small></h2>
+      <button id="undo" type="button" disabled>撤回最近一笔</button>
+    </header>
+    <ol id="rows"></ol>
+    <p id="empty">本轮还没有登记记录。</p>
+  </section>
+</main>
+<script>
+  const input = document.querySelector('#box');
+  const feedback = document.querySelector('#feedback');
+  const undo = document.querySelector('#undo');
+  const rows = document.querySelector('#rows');
+  const records = new Map();
+  const order = [];
+  const clock = new Intl.DateTimeFormat('zh-CN', {hour:'2-digit', minute:'2-digit', second:'2-digit', hour12:false});
+  function render() {
+    document.querySelector('#count').textContent = order.length;
+    undo.disabled = !order.length;
+    document.querySelector('#empty').hidden = Boolean(order.length);
+    rows.replaceChildren();
+    for (const id of order.slice(-8).reverse()) {
+      const record = records.get(id);
+      const row = document.createElement('li');
+      const name = document.createElement('strong');
+      const time = document.createElement('time');
+      name.textContent = record.box;
+      time.dateTime = record.at.toISOString();
+      time.textContent = clock.format(record.at);
+      row.append(name, time);
+      rows.append(row);
+    }
+  }
+  function report(message, warning = false) {
+    feedback.textContent = message;
+    feedback.toggleAttribute('data-warning', warning);
+    input.focus();
+  }
+  document.querySelector('#entry').addEventListener('submit', event => {
+    event.preventDefault();
+    const box = input.value.trim();
+    if (!box) return report('请先输入或扫描箱号。', true);
+    const id = box.toUpperCase();
+    const prior = records.get(id);
+    if (prior) {
+      report('重复箱号 ' + prior.box + '，已于 ' + clock.format(prior.at) + ' 登记。', true);
+      input.select();
+      return;
+    }
+    records.set(id, {box, at: new Date()});
+    order.push(id);
+    input.value = '';
+    render();
+    report('已登记 ' + box + '。');
+  });
+  undo.addEventListener('click', () => {
+    const id = order.pop();
+    const box = records.get(id).box;
+    records.delete(id);
+    render();
+    report('已撤回 ' + box + '，可以重新登记。');
+  });
+</script>
+</html>

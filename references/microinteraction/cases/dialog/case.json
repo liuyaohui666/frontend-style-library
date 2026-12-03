@@ -1,0 +1,28 @@
+{
+  "id": "dialog",
+  "category": "交互与动效设计",
+  "status": "待评",
+  "captureDate": "2026-12-03",
+  "date": "2026-12-03",
+  "browser": "Microsoft Edge 158（Windows，headless）",
+  "viewport": "960 × 660，DPR 1",
+  "crop": "录取原站整个可见视口；左上角时钟和短暂的指针圆环是采集标记。",
+  "source": "Bootstrap 5.3.9 官方在线交互演示",
+  "resource": "原站实拍",
+  "url": "https://getbootstrap.com/docs/5.3/components/modal/#live-demo",
+  "extraEvidence": [
+    {
+      "file": "during.jpg",
+      "caption": "遮罩已就位，面板仍在变亮并向下落位。"
+    }
+  ],
+  "number": 4,
+  "name": "Bootstrap · 分层打开与关闭弹窗",
+  "component": "模态窗口与背景遮罩",
+  "action": "点击 Launch demo modal，以 Close 或 Esc 关闭，再次打开；额外在进场中按 Esc，在退场中点原入口。",
+  "before": "页面可以直接操作，窗口和遮罩均不可见。",
+  "after": "页面被遮暗，单个对话框出现于上方，焦点进入窗口。",
+  "restored": "退场结束后遮罩移除，焦点回到原入口，再点可以重开。",
+  "transfer": "低频确认需要区分前后层时，先交代背景，再引入前景；退出时及时把控制权交回。",
+  "boundary": "连续操作较多时应缩短分层或直接显示；本次入场 Esc、离场中重开均未响应，须单独处理。"
+}

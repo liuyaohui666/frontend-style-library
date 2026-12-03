@@ -1,0 +1,491 @@
+{
+  "timings": {
+    "track": [
+      "border-color, background-color",
+      "0.15s, 0.15s",
+      "ease, ease",
+      "0s, 0s"
+    ],
+    "thumb": [
+      "translate, background-color, border-color, box-shadow",
+      "0.15s, 0.15s, 0.15s, 0.15s",
+      "ease, ease, ease, ease",
+      "0s, 0s, 0s, 0s"
+    ]
+  },
+  "marks": [
+    {
+      "ms": 291,
+      "text": "指针进入 · 空白"
+    },
+    {
+      "ms": 333,
+      "text": "指针进入 · primary"
+    },
+    {
+      "ms": 334,
+      "text": "pointerdown · primary"
+    },
+    {
+      "ms": 334,
+      "text": "pointerup · primary"
+    },
+    {
+      "ms": 334,
+      "text": "click · primary"
+    },
+    {
+      "ms": 335,
+      "text": "click · primary"
+    },
+    {
+      "ms": 335,
+      "text": "sl-change · primary"
+    },
+    {
+      "ms": 592,
+      "text": "pointerdown · primary"
+    },
+    {
+      "ms": 593,
+      "text": "pointerup · primary"
+    },
+    {
+      "ms": 593,
+      "text": "click · primary"
+    },
+    {
+      "ms": 594,
+      "text": "click · primary"
+    },
+    {
+      "ms": 594,
+      "text": "sl-change · primary"
+    },
+    {
+      "ms": 839,
+      "text": "pointerdown · primary"
+    },
+    {
+      "ms": 840,
+      "text": "pointerup · primary"
+    },
+    {
+      "ms": 840,
+      "text": "click · primary"
+    },
+    {
+      "ms": 840,
+      "text": "click · primary"
+    },
+    {
+      "ms": 840,
+      "text": "sl-change · primary"
+    },
+    {
+      "ms": 879,
+      "text": "pointerdown · primary"
+    },
+    {
+      "ms": 879,
+      "text": "pointerup · primary"
+    },
+    {
+      "ms": 879,
+      "text": "click · primary"
+    },
+    {
+      "ms": 880,
+      "text": "click · primary"
+    },
+    {
+      "ms": 880,
+      "text": "sl-change · primary"
+    },
+    {
+      "ms": 1150,
+      "text": "keydown ·  "
+    },
+    {
+      "ms": 1153,
+      "text": "click · primary"
+    },
+    {
+      "ms": 1153,
+      "text": "sl-change · primary"
+    }
+  ],
+  "states": [
+    {
+      "ms": 7,
+      "checked": false,
+      "nativeChecked": false,
+      "knobX": 26,
+      "translate": "-9px",
+      "track": "rgb(161, 161, 170)"
+    },
+    {
+      "ms": 341,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 26,
+      "translate": "-9px",
+      "track": "rgb(161, 161, 170)"
+    },
+    {
+      "ms": 358,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 28.03,
+      "translate": "-6.97259px",
+      "track": "rgb(143, 158, 173)"
+    },
+    {
+      "ms": 374,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 32.24,
+      "translate": "-2.76215px",
+      "track": "rgb(106, 151, 180)"
+    },
+    {
+      "ms": 391,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 36.36,
+      "translate": "1.35846px",
+      "track": "rgb(70, 144, 187)"
+    },
+    {
+      "ms": 408,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 39.34,
+      "translate": "4.3409px",
+      "track": "rgb(43, 139, 191)"
+    },
+    {
+      "ms": 425,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 41.34,
+      "translate": "6.34435px",
+      "track": "rgb(25, 136, 195)"
+    },
+    {
+      "ms": 443,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 42.65,
+      "translate": "7.65096px",
+      "track": "rgb(14, 134, 197)"
+    },
+    {
+      "ms": 459,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 43.45,
+      "translate": "8.45295px",
+      "track": "rgb(7, 133, 198)"
+    },
+    {
+      "ms": 475,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 43.87,
+      "translate": "8.87329px",
+      "track": "rgb(3, 132, 199)"
+    },
+    {
+      "ms": 492,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 44,
+      "translate": "9px",
+      "track": "rgb(2, 132, 199)"
+    },
+    {
+      "ms": 608,
+      "checked": false,
+      "nativeChecked": false,
+      "knobX": 44,
+      "translate": "9px",
+      "track": "rgb(2, 132, 199)"
+    },
+    {
+      "ms": 625,
+      "checked": false,
+      "nativeChecked": false,
+      "knobX": 41.96,
+      "translate": "6.95714px",
+      "track": "rgb(20, 135, 196)"
+    },
+    {
+      "ms": 641,
+      "checked": false,
+      "nativeChecked": false,
+      "knobX": 37.77,
+      "translate": "2.76844px",
+      "track": "rgb(57, 142, 189)"
+    },
+    {
+      "ms": 658,
+      "checked": false,
+      "nativeChecked": false,
+      "knobX": 33.63,
+      "translate": "-1.37493px",
+      "track": "rgb(94, 149, 182)"
+    },
+    {
+      "ms": 675,
+      "checked": false,
+      "nativeChecked": false,
+      "knobX": 30.66,
+      "translate": "-4.33754px",
+      "track": "rgb(120, 153, 177)"
+    },
+    {
+      "ms": 691,
+      "checked": false,
+      "nativeChecked": false,
+      "knobX": 28.66,
+      "translate": "-6.34212px",
+      "track": "rgb(138, 157, 174)"
+    },
+    {
+      "ms": 708,
+      "checked": false,
+      "nativeChecked": false,
+      "knobX": 27.35,
+      "translate": "-7.64955px",
+      "track": "rgb(149, 159, 172)"
+    },
+    {
+      "ms": 725,
+      "checked": false,
+      "nativeChecked": false,
+      "knobX": 26.55,
+      "translate": "-8.45213px",
+      "track": "rgb(156, 160, 171)"
+    },
+    {
+      "ms": 742,
+      "checked": false,
+      "nativeChecked": false,
+      "knobX": 26.13,
+      "translate": "-8.87293px",
+      "track": "rgb(160, 161, 170)"
+    },
+    {
+      "ms": 758,
+      "checked": false,
+      "nativeChecked": false,
+      "knobX": 26,
+      "translate": "-9px",
+      "track": "rgb(161, 161, 170)"
+    },
+    {
+      "ms": 841,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 26,
+      "translate": "-9px",
+      "track": "rgb(161, 161, 170)"
+    },
+    {
+      "ms": 858,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 28.04,
+      "translate": "-6.95553px",
+      "track": "rgb(143, 158, 173)"
+    },
+    {
+      "ms": 875,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 32.23,
+      "translate": "-2.76625px",
+      "track": "rgb(106, 151, 180)"
+    },
+    {
+      "ms": 893,
+      "checked": false,
+      "nativeChecked": false,
+      "knobX": 28.78,
+      "translate": "-6.22179px",
+      "track": "rgb(136, 157, 174)"
+    },
+    {
+      "ms": 908,
+      "checked": false,
+      "nativeChecked": false,
+      "knobX": 26.56,
+      "translate": "-8.44445px",
+      "track": "rgb(156, 160, 171)"
+    },
+    {
+      "ms": 925,
+      "checked": false,
+      "nativeChecked": false,
+      "knobX": 26,
+      "translate": "-8.99522px",
+      "track": "rgb(161, 161, 170)"
+    },
+    {
+      "ms": 942,
+      "checked": false,
+      "nativeChecked": false,
+      "knobX": 26,
+      "translate": "-9px",
+      "track": "rgb(161, 161, 170)"
+    },
+    {
+      "ms": 1159,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 26,
+      "translate": "-9px",
+      "track": "rgb(161, 161, 170)"
+    },
+    {
+      "ms": 1175,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 28.01,
+      "translate": "-6.98819px",
+      "track": "rgb(143, 158, 173)"
+    },
+    {
+      "ms": 1192,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 32.22,
+      "translate": "-2.78349px",
+      "track": "rgb(106, 151, 180)"
+    },
+    {
+      "ms": 1209,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 36.36,
+      "translate": "1.36317px",
+      "track": "rgb(69, 144, 187)"
+    },
+    {
+      "ms": 1225,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 39.34,
+      "translate": "4.34411px",
+      "track": "rgb(43, 139, 191)"
+    },
+    {
+      "ms": 1243,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 41.34,
+      "translate": "6.33679px",
+      "track": "rgb(26, 136, 195)"
+    },
+    {
+      "ms": 1259,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 42.65,
+      "translate": "7.65232px",
+      "track": "rgb(14, 134, 197)"
+    },
+    {
+      "ms": 1275,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 43.45,
+      "translate": "8.45017px",
+      "track": "rgb(7, 133, 198)"
+    },
+    {
+      "ms": 1293,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 43.87,
+      "translate": "8.87364px",
+      "track": "rgb(3, 132, 199)"
+    },
+    {
+      "ms": 1309,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 44,
+      "translate": "9px",
+      "track": "rgb(2, 132, 199)"
+    }
+  ],
+  "checkpoints": [
+    {
+      "label": "before",
+      "ms": 295,
+      "checked": false,
+      "nativeChecked": false,
+      "knobX": 26,
+      "translate": "-9px",
+      "track": "rgb(161, 161, 170)"
+    },
+    {
+      "label": "on",
+      "ms": 558,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 44,
+      "translate": "9px",
+      "track": "rgb(2, 132, 199)"
+    },
+    {
+      "label": "off",
+      "ms": 815,
+      "checked": false,
+      "nativeChecked": false,
+      "knobX": 26,
+      "translate": "-9px",
+      "track": "rgb(161, 161, 170)"
+    },
+    {
+      "label": "before-reverse",
+      "ms": 878,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 32.23,
+      "translate": "-2.76625px",
+      "track": "rgb(106, 151, 180)"
+    },
+    {
+      "label": "after-reverse",
+      "ms": 1136,
+      "checked": false,
+      "nativeChecked": false,
+      "knobX": 26,
+      "translate": "-9px",
+      "track": "rgb(161, 161, 170)"
+    },
+    {
+      "label": "space",
+      "ms": 1345,
+      "checked": true,
+      "nativeChecked": true,
+      "knobX": 44,
+      "translate": "9px",
+      "track": "rgb(2, 132, 199)"
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+  "viewport": [
+    660,
+    350
+  ],
+  "dpr": 1,
+  "clock": "all ms are relative to fixture startup, read using performance.now() and requestAnimationFrame",
+  "observationDate": "2026-12-03",
+  "engine": "158.0.4370.45",
+  "packageIntegrity": "sha256:8d213fdff247fe42c90a9d613b1f75fc81f91018a5cee532e92e19e3da5478d5",
+  "errors": []
+}

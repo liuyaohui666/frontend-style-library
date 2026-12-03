@@ -1,0 +1,51 @@
+{
+  "category": "公司管理系统",
+  "browser": "Microsoft Edge 158（桌面）",
+  "viewport": "1440 × 900，DPR 1",
+  "crop": "桌面完整视口，三帧保留相同取景。",
+  "date": "2026-12-02",
+  "status": "专项保留",
+  "id": "snipe-it",
+  "name": "Snipe-IT",
+  "url": "https://demo.snipeitapp.com/hardware/1",
+  "entryUrl": "https://snipeitapp.com/demo",
+  "access": "官方 Demo 页选择 Launch Demo Now，按站方公开的演示账号登录；在 Assets 资产清单选中设备。本次直接复核 1 号演示资产。",
+  "scene": "企业 IT／固定资产管理",
+  "pageType": "资产台账／单台设备详情",
+  "visual": [
+    "资产编号面包屑",
+    "双栏详情",
+    "设备缩略图"
+  ],
+  "component": "固定资产摘要与可切换的流转记录",
+  "interaction": [
+    "点击历史标签",
+    "核对设备身份",
+    "切回详情"
+  ],
+  "composition": "资产详情的右侧保留设备照片和摘要；左侧分区展示资产资料、财务数据或业务记录。顶部标签行给出历史记录数。",
+  "action": "进入 1 号 MacBook 资产详情，点击工具栏上带计数的 History 图标，再点最左侧 Details 图标。",
+  "before": "设备详情显示部署状态、资产编号、最近借出和预期归还时间，右侧可见笔记本照片。",
+  "after": "History 将左侧换为事件表。实测包含新建、借出和接收三条；右侧设备照片和摘要保持可见。",
+  "restored": "Details 恢复部署状态、设备资料和成本字段，仍是同一台设备。",
+  "transfer": "资产借还、维修和设备巡检需要查历史时，把对象摘要保留在视野中，方便对照每条动作属于哪台设备。",
+  "boundary": "这是老式台账中的局部布局候选。图标很多，常用标签若缺文字会增加识别成本；事件条数会随共享演示重置而变化。",
+  "prompt": "把「设备摘要固定、左侧切换历史」拆出来用在资产台账，是否值得保留？",
+  "overviewCaption": "Assets 资产清单用小图、编号、型号、状态和归属帮助管理员定位设备。",
+  "overviewUrl": "https://demo.snipeitapp.com/hardware",
+  "contextUrl": "https://demo.snipeitapp.com/hardware/1",
+  "recordedReview": {
+    "style": "专项保留",
+    "check": "待核",
+    "note": "很好，"
+  },
+  "reviewSource": {
+    "type": "用户填写的观察册表单",
+    "file": "../user-review.json",
+    "exportedAt": "2026-12-02T07:34:37.721Z"
+  },
+  "reviewScope": "资产管理系统专项。详情与流转记录是本次采样对象，用户给出总体好评。",
+  "number": 7,
+  "captureDate": "2026-12-02",
+  "resource": "原站实拍"
+}

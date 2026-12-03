@@ -1,0 +1,28 @@
+{
+  "id": "menu",
+  "category": "交互与动效设计",
+  "status": "待评",
+  "captureDate": "2026-12-03",
+  "date": "2026-12-03",
+  "browser": "Microsoft Edge 158（Windows，headless）",
+  "viewport": "960 × 660，DPR 1",
+  "crop": "录取原站整个可见视口；左上角时钟和短暂的指针圆环是采集标记。",
+  "source": "Bootstrap 5.3.9 官方在线交互演示",
+  "resource": "原站实拍",
+  "url": "https://getbootstrap.com/docs/5.3/components/dropdowns/#single-button",
+  "extraEvidence": [
+    {
+      "file": "during.jpg",
+      "caption": "第一次点击后的一帧；点位圆环尚在，列表已经完整可见。"
+    }
+  ],
+  "number": 3,
+  "name": "Bootstrap · 就近操作菜单",
+  "component": "按钮锚定的短菜单",
+  "action": "点击 Dropdown button，点击其右侧空白处；接着快速开、关、开，按向下键进入列表，再按 Esc。",
+  "before": "单个按钮占位，下面能看到示例区底线。",
+  "after": "菜单左缘与按钮一致，三项列表紧贴按钮下方；周围文档位置稳定。",
+  "restored": "外部点按后菜单消失；键盘 Esc 关闭后焦点回到按钮。",
+  "transfer": "紧邻触发器的高频短菜单可以直接显隐，靠位置和清晰当前焦点解释归属。",
+  "boundary": "右键菜单、重定位或内容分批载入时另测。此案例没有可借的弹跳或滑入。"
+}

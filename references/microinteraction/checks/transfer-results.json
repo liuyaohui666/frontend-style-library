@@ -1,0 +1,57 @@
+[
+  {
+    "variant": "before",
+    "name": "a",
+    "entryCount": 24,
+    "duplicateMessage": "BX-024 已于 09:17:31 登记，本次未计入。",
+    "focusAfterUndo": "box",
+    "activeAnimationsAfterEntry": 0
+  },
+  {
+    "variant": "before",
+    "name": "b",
+    "visibleChangesOnOpen": 2,
+    "openDetails": true,
+    "showCss": {
+      "animation": "enter",
+      "duration": "0.16s"
+    },
+    "reduced": "0s",
+    "result": "当前版本 V4 · 刚刚 · 本次恢复",
+    "focusAfterConfirm": "history-heading"
+  },
+  {
+    "variant": "after",
+    "name": "a",
+    "entryCount": 24,
+    "duplicateMessage": "重复箱号 BX-024，已于 09:17:32 登记。",
+    "focusAfterUndo": "box",
+    "activeAnimationsAfterEntry": 0
+  },
+  {
+    "variant": "after",
+    "name": "b",
+    "visibleChangesOnOpen": 0,
+    "openDetails": false,
+    "showCss": {
+      "animation": "enter",
+      "duration": "0.15s"
+    },
+    "reduced": "0s",
+    "result": "当前版本 v4 · 已从 v2 恢复",
+    "focusAfterConfirm": "document-title"
+  },
+  {
+    "variant": "revised",
+    "name": "b",
+    "visibleChangesOnOpen": 2,
+    "openDetails": true,
+    "showCss": {
+      "animation": "enter",
+      "duration": "0.15s"
+    },
+    "reduced": "0s",
+    "result": "当前版本 v4 · 已从 v2 恢复",
+    "focusAfterConfirm": "document-title"
+  }
+]

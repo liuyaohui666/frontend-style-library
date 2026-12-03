@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>文档版本 · 夜间交接说明</title>
+<style>
+* { box-sizing: border-box }
+body { margin: 0; background: #f7f4ee; color: #302b28; font: 16px/1.6 "Microsoft YaHei",sans-serif }
+main { max-width: 620px; margin: auto; padding: 40px 24px }
+h1, h2, h3, p, dl { margin: 0 }
+h1, h2 { font-family: "Songti SC", SimSun, Georgia, serif }
+h1 { font-size: clamp(29px, 8vw, 43px); line-height: 1.25; margin-bottom: 8px }
+h2 { font-size: 23px; line-height: 1.35 }
+h3 { font-size: 16px }
+.muted, .stamp, .local { color: #665f58; font-size: 14px }
+.doc { padding: 22px 0 26px; margin: 18px 0 25px; border-block: 1px solid #c4bcb1 }
+dl { display: grid; grid-template-columns: 5em 1fr; gap: 12px 14px }
+dt { color: #61574f }
+dd { margin: 0 }
+ol { list-style: none; padding: 0; margin: 12px 0 }
+li { padding: 13px 0; display: flex; align-items: center; justify-content: space-between; gap: 9px; border-bottom: 1px solid #d6cfc5 }
+li strong { display: block; font-size: 16px }
+button { cursor: pointer; border: 1px solid #938174; border-radius: 4px; background: transparent; color: #5d3e31; padding: 9px 14px; min-height: 44px; font: inherit }
+button:focus-visible, summary:focus-visible { outline: 3px solid #946953; outline-offset: 3px }
+#feedback { color: #376042; font-weight: 600 }
+#feedback:not(:empty) { margin-top: 14px }
+.local { margin-top: 18px }
+dialog { padding: 0; width: min(470px, 100%); max-width: 100%; max-height: 89dvh; background: #fdfbf7; color: inherit; border: 1px solid #b5aa9d; border-radius: 8px; overflow: auto }
+dialog::backdrop { background: rgb(39 32 28 / .38) }
+dialog[open] { animation: enter 160ms ease-out }
+@keyframes enter { from { opacity: .5; transform: translateY(7px) } }
+.sheet { padding: 22px }
+.sheet h2 { margin-bottom: 6px }
+details { border-block: 1px solid #d4ccc1; margin: 18px 0 0; padding: 8px 0 4px }
+summary { cursor: pointer; padding: 8px 0; font-weight: 600 }
+.change { padding: 10px 0; border-top: 1px dotted #c6bcaf }
+.change p { display: grid; grid-template-columns: 4em 1fr; column-gap: 7px }
+.change span:first-child { color: #695f56; font-size: 14px; padding-top: 2px }
+.change p:last-child { font-weight: 600 }
+.actions { position: sticky; bottom: 0; display: flex; gap: 10px; padding: 12px 22px max(15px, env(safe-area-inset-bottom)); background: #fdfbf7; border-top: 1px solid #ddd6cd }
+.actions button { flex: 1 }
+#confirm { background: #624234; color: white; border-color: #624234; flex: 2 }
+@media(max-width:520px) {
+  main { padding: 26px 20px }
+  dialog { margin: auto 0 0; border-radius: 14px 14px 0 0; width: 100% }
+}
+@media(prefers-reduced-motion: reduce) { dialog[open] { animation: none } }
+</style>
+<main>
+  <h1>夜间交接说明</h1>
+  <p id="current" class="muted"></p>
+  <div class="doc"><dl id="body-copy"></dl></div>
+  <h2 id="history-heading" tabindex="-1">历史版本</h2>
+  <p id="feedback" role="status"></p>
+  <ol aria-labelledby="history-heading"></ol>
+  <p class="local">本地模拟，刷新后回到初始版本。</p>
+</main>
+<dialog aria-labelledby="preview-title" aria-describedby="context">
+  <div class="sheet">
+    <h2 id="preview-title" tabindex="-1">恢复预览</h2>
+    <p id="context"></p>
+    <details open><summary></summary><div id="changes"></div></details>
+  </div>
+  <div class="actions"><button id="cancel">取消</button><button id="confirm">确认恢复</button></div>
+</dialog>
+<script>
+const fields = ['交接地点', '交接时间', '值班记录'];
+let current = {version:3, date:'11 月 28 日', author:'林禾', values:['东门值班室', '21:30 前', '提交电子交接单']};
+const history = [{version:2, date:'11 月 19 日', author:'周晴', values:['北门服务台', '21:00 前', '提交电子交接单']}];
+const modal = document.querySelector('dialog');
+let target;
+function el(tag, text) {
+  const node = document.createElement(tag);
+  node.textContent = text;
+  return node;
+}
+function render() {
+  document.querySelector('#current').textContent = '当前版本 V' + current.version + ' · ' + current.date + ' · ' + current.author;
+  const copy = document.querySelector('#body-copy');
+  copy.replaceChildren();
+  fields.forEach((label,i) => copy.append(el('dt',label), el('dd',current.values[i])));
+  const list = document.querySelector('ol');
+  list.replaceChildren();
+  for (const item of history) {
+    const row = document.createElement('li');
+    const name = document.createElement('div');
+    const stamp = el('div',item.date + ' · ' + item.author);
+    stamp.className = 'stamp';
+    name.append(el('strong','版本 V' + item.version), stamp);
+    row.append(name);
+    if (item.values.some((value,i) => value !== current.values[i])) {
+      const button = el('button','预览恢复');
+      button.setAttribute('aria-label', '预览恢复版本 V' + item.version);
+      button.addEventListener('click', () => preview(item));
+      row.append(button);
+    } else {
+      const same = el('small','与当前内容一致');
+      same.className = 'muted';
+      row.append(same);
+    }
+    list.append(row);
+  }
+}
+function preview(item) {
+  target = item;
+  document.querySelector('#context').textContent = '《夜间交接说明》将采用 V' + item.version + ' 的内容，保存为新版本 V' + (current.version+1) + '。';
+  const changes = document.querySelector('#changes');
+  changes.replaceChildren();
+  fields.forEach((label,i) => {
+    if (item.values[i] === current.values[i]) return;
+    const change = document.createElement('div');
+    change.className = 'change';
+    change.append(el('h3',label));
+    for (const [state,value] of [['当前',current.values[i]],['恢复后',item.values[i]]]) {
+      const p = document.createElement('p');
+      p.append(el('span',state),el('span',value));
+      change.append(p);
+    }
+    changes.append(change);
+  });
+  document.querySelector('summary').textContent = '改动明细（' + changes.childElementCount + ' 处）';
+  document.querySelector('details').open = true;
+  modal.showModal();
+  modal.scrollTop = 0;
+  document.querySelector('#preview-title').focus({preventScroll:true});
+}
+document.querySelector('#cancel').addEventListener('click', () => modal.close());
+document.querySelector('#confirm').addEventListener('click', () => {
+  const restored = target;
+  history.unshift(current);
+  current = {version:current.version+1, date:'刚刚', author:'本次恢复', values:[...restored.values]};
+  modal.close();
+  render();
+  document.querySelector('#feedback').textContent = '已将 V' + restored.version + ' 的内容恢复为 V' + current.version + '。';
+  document.querySelector('#history-heading').focus();
+});
+render();
+</script>
+</html>

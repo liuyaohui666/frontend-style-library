@@ -1,0 +1,39 @@
+{
+  "id": "baggu",
+  "name": "BAGGU",
+  "url": "https://baggu.com/products/medium-nylon-crescent-bag-studs",
+  "contextUrl": "https://baggu.com/",
+  "scene": "服饰零售",
+  "pageType": "品牌商店／商品详情",
+  "visual": [
+    "棚拍巨幅商品图",
+    "密排黑字",
+    "圆形色样"
+  ],
+  "component": "配色色样与购买状态",
+  "interaction": [
+    "点选色样",
+    "变体换页",
+    "切回"
+  ],
+  "composition": "商店首页用三张并排的人物照片和彩色标题带开场。进入商品页后，控制集中在左栏，右侧让给大幅实物与上身照。下段再把三种大小放到相同拍摄尺度下比较。",
+  "action": "打开 Medium Nylon Crescent Bag 的 Studs 款。在左侧 SOLIDS 一行点黄绿色 Chartreuse 色样，移开指针，再点回 Studs。两次选择都会更新地址栏中的配色。",
+  "before": "Studs 的实物是黑色，色名和价格在左侧，主按钮写着 ADD TO CART。",
+  "after": "包身和上身照换为黄绿色，取样时该配色售罄，原按钮位置改为 NOTIFY ME。图像与销售状态一起确认当前选择。",
+  "restored": "切回 Studs 后，黑色实物、色名和加入购物车入口一并恢复。",
+  "transfer": "服饰、家居有真实配色照片时，让色样、商品图与可执行动作一起更新。买家能在同一视线范围确认所选版本。",
+  "boundary": "依赖每个变体有同角度图片和对应库存。若只有文字差异，整栏换图会放大操作成本。商品供应状态随时会变。",
+  "prompt": "看到黄绿色包时，你是否也注意到购买动作已经改变？只借色样，还是把库存反馈一起借走？",
+  "overviewCaption": "同一模特并排呈现小、中、大三款，照片下附尺寸、肩带长度和可容纳物品。",
+  "browser": "Microsoft Edge 158（桌面）",
+  "viewport": "1440 × 900，DPR 1",
+  "crop": "商品页首屏全幅；三帧滚动位置均为 0。",
+  "date": "2026-12-02",
+  "status": "不予采纳",
+  "siteDecision": {
+    "decision": "不予采纳",
+    "scope": "本轮观察的品牌商店与商品详情。"
+  },
+  "userQuote": "第七个，不予采纳；",
+  "captured": "2026-12-02"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "disclosure",
+  "category": "交互与动效设计",
+  "status": "待评",
+  "captureDate": "2026-12-03",
+  "date": "2026-12-03",
+  "browser": "Microsoft Edge 158（Windows，headless）",
+  "viewport": "960 × 660，DPR 1",
+  "crop": "录取原站整个可见视口；左上角时钟和短暂的指针圆环是采集标记。",
+  "source": "Bootstrap 5.3.9 官方在线交互演示",
+  "resource": "原站实拍",
+  "url": "https://getbootstrap.com/docs/5.3/components/accordion/#flush",
+  "extraEvidence": [
+    {
+      "file": "during.jpg",
+      "caption": "第一段文字部分露出，第二个标题已经下移但尚未到终点。"
+    }
+  ],
+  "number": 6,
+  "name": "Bootstrap · 折叠段落与相邻内容让位",
+  "component": "折叠面板与相邻标题",
+  "action": "点第一行打开，再点收起；开、关各自进行时再次点击；之后用 Enter 和空格切换。",
+  "before": "三行标题相邻，第一段正文隐藏。",
+  "after": "第一段正文在原处展开，第二个标题下移，按钮的方向提示翻转。",
+  "restored": "正文隐藏，第二个标题回到原位，第一行继续可以操作。",
+  "transfer": "短帮助或设置段落可让真实内容高度参与布局，用相邻标题的位置说明展开范围。",
+  "boundary": "经常反向、内容会异步增长或列表很密时要重测。此演示会忽略进行中的第二次点击。手机恢复预览应在确认前露出决定去留的新旧值，折叠可用于附属历史。"
+}

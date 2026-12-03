@@ -1,0 +1,55 @@
+{
+  "category": "公司官网",
+  "access": "官网公开",
+  "browser": "Microsoft Edge 158（桌面）",
+  "viewport": "1440 × 900，DPR 1",
+  "date": "2026-12-02",
+  "resource": "原站实拍",
+  "status": "留整页",
+  "id": "huawei",
+  "name": "华为集团",
+  "url": "https://www.huawei.com/cn/",
+  "entryUrl": "https://www.huawei.com/cn/",
+  "contextUrl": "https://www.huawei.com/cn/",
+  "overviewUrl": "https://www.huawei.com/cn/corporate-information",
+  "scene": "多业务集团／访客分流",
+  "pageType": "集团首页",
+  "visual": [
+    "白底细分隔线",
+    "一级导航留白",
+    "品牌标识左对齐"
+  ],
+  "component": "集团业务站点切换面板",
+  "interaction": [
+    "点击展开",
+    "再次点击收起"
+  ],
+  "composition": "页首分为两层。窄工具栏收纳集团站点与地区选择，下方主导航留给产品、服务和公司信息。展开集团站点目录时，从两层之间插入一整行白底面板，访客仍能看到主导航。",
+  "action": "在首页最上方点击「集团网站」，辨认当前站点与旗下业务站，再点击同一入口收起。",
+  "before": "右上窄栏只显示「集团网站」与「选择区域/语言」，下方品牌标识和主导航同处一行。",
+  "after": "白色面板列出当前集团网站和六个业务网站，包括企业、运营商、消费者、云、数字能源与智能汽车解决方案。主导航随面板向下移。",
+  "restored": "再次点击后站点目录收起，主导航回到顶部原位。前后恢复图像逐像素一致。",
+  "transfer": "当企业、消费者、合作伙伴各有独立站点时，可把受众分流放在全站都能找到的窄工具栏。站点名称要让初次访问的人也能判断去向。",
+  "boundary": "适合已形成多个独立业务门户的集团。小公司只有同站栏目时，再加一级站点选择会增加查找成本。",
+  "prompt": "你会保留顶栏入口、展开时下推主导航的方式，还是只保留展开面板中的站点分组？",
+  "overviewCaption": "公司简介内页。「华为是谁」把标题和介绍并排，文字下方接公司建筑照片。",
+  "crop": {
+    "x": 0,
+    "y": 0,
+    "width": 1440,
+    "height": 355
+  },
+  "recordedReview": {
+    "style": "留整页",
+    "check": "待核",
+    "note": ""
+  },
+  "reviewSource": {
+    "type": "用户填写的观察册表单",
+    "file": "../user-review.json",
+    "exportedAt": "2026-12-02T07:34:37.721Z"
+  },
+  "reviewScope": "整页参考，多业务集团官网的首屏、主导航和旗下业务站入口。",
+  "number": 1,
+  "captureDate": "2026-12-02"
+}

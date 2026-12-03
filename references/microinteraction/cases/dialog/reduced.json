@@ -1,0 +1,67 @@
+{
+  "url": "https://getbootstrap.com/docs/5.3/components/modal/",
+  "version": "5.3.9",
+  "reducedMotion": true,
+  "before": {
+    "trigger": null,
+    "panel": {
+      "display": "none",
+      "opacity": "0",
+      "duration": "0s",
+      "height": 0
+    },
+    "surface": {
+      "display": "block",
+      "opacity": "1",
+      "duration": "0s",
+      "height": 0
+    },
+    "backdrop": null,
+    "arrowDuration": "0s",
+    "active": "BODY",
+    "focusAtTrigger": false
+  },
+  "open": {
+    "trigger": null,
+    "panel": {
+      "display": "block",
+      "opacity": "1",
+      "duration": "0s",
+      "height": 660
+    },
+    "surface": {
+      "display": "block",
+      "opacity": "1",
+      "duration": "0s",
+      "height": 208
+    },
+    "backdrop": {
+      "display": "block",
+      "opacity": "0.5",
+      "duration": "0s",
+      "height": 660
+    },
+    "arrowDuration": "0s",
+    "active": "DIV",
+    "focusAtTrigger": false
+  },
+  "closed": {
+    "trigger": null,
+    "panel": {
+      "display": "none",
+      "opacity": "0",
+      "duration": "0s",
+      "height": 0
+    },
+    "surface": {
+      "display": "block",
+      "opacity": "1",
+      "duration": "0s",
+      "height": 0
+    },
+    "backdrop": null,
+    "arrowDuration": "0s",
+    "active": "BUTTON",
+    "focusAtTrigger": true
+  }
+}

@@ -1,0 +1,519 @@
+{
+  "timings": {
+    "button": [
+      "background-color, color, border, box-shadow",
+      "0.05s, 0.05s, 0.05s, 0.05s",
+      "ease, ease, ease, ease",
+      "0s, 0s, 0s, 0s"
+    ]
+  },
+  "marks": [
+    {
+      "ms": 354,
+      "text": "指针进入 · 空白"
+    },
+    {
+      "ms": 403,
+      "text": "指针进入 · primary"
+    },
+    {
+      "ms": 657,
+      "text": "pointerdown · primary"
+    },
+    {
+      "ms": 886,
+      "text": "pointerup · primary"
+    },
+    {
+      "ms": 886,
+      "text": "click · primary"
+    },
+    {
+      "ms": 1103,
+      "text": "指针进入 · 空白"
+    },
+    {
+      "ms": 1320,
+      "text": "指针进入 · primary"
+    },
+    {
+      "ms": 1354,
+      "text": "指针进入 · 空白"
+    },
+    {
+      "ms": 1542,
+      "text": "指针进入 · disabled"
+    },
+    {
+      "ms": 1542,
+      "text": "pointerdown · disabled"
+    },
+    {
+      "ms": 1543,
+      "text": "pointerup · disabled"
+    },
+    {
+      "ms": 1768,
+      "text": "keydown ·  "
+    },
+    {
+      "ms": 1769,
+      "text": "click · primary"
+    }
+  ],
+  "states": [
+    {
+      "ms": 69,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(2, 132, 199)",
+        "rgb(2, 132, 199)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 0
+    },
+    {
+      "ms": 420,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(9, 151, 219)",
+        "rgb(9, 151, 219)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 0
+    },
+    {
+      "ms": 436,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(13, 163, 230)",
+        "rgb(13, 163, 230)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 0
+    },
+    {
+      "ms": 453,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(14, 165, 233)",
+        "rgb(14, 165, 233)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 0
+    },
+    {
+      "ms": 687,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(7, 146, 213)",
+        "rgb(7, 146, 213)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 0
+    },
+    {
+      "ms": 703,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(3, 134, 201)",
+        "rgb(3, 134, 201)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 0
+    },
+    {
+      "ms": 720,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(2, 132, 199)",
+        "rgb(2, 132, 199)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 0
+    },
+    {
+      "ms": 887,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(2, 132, 199)",
+        "rgb(2, 132, 199)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 1
+    },
+    {
+      "ms": 904,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(9, 151, 219)",
+        "rgb(9, 151, 219)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 1
+    },
+    {
+      "ms": 920,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(13, 163, 230)",
+        "rgb(13, 163, 230)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 1
+    },
+    {
+      "ms": 937,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(14, 165, 233)",
+        "rgb(14, 165, 233)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 1
+    },
+    {
+      "ms": 1120,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(7, 146, 213)",
+        "rgb(7, 146, 213)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 1
+    },
+    {
+      "ms": 1137,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(3, 134, 201)",
+        "rgb(3, 134, 201)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 1
+    },
+    {
+      "ms": 1154,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(2, 132, 199)",
+        "rgb(2, 132, 199)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 1
+    },
+    {
+      "ms": 1337,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(9, 151, 219)",
+        "rgb(9, 151, 219)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 1
+    },
+    {
+      "ms": 1356,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(3, 135, 202)",
+        "rgb(9, 151, 219)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 1
+    },
+    {
+      "ms": 1370,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(2, 132, 199)",
+        "rgb(3, 135, 202)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 1
+    },
+    {
+      "ms": 1387,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(2, 132, 199)",
+        "rgb(2, 132, 199)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 1
+    },
+    {
+      "ms": 1770,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(2, 132, 199)",
+        "rgb(2, 132, 199)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 2
+    }
+  ],
+  "checkpoints": [
+    {
+      "label": "before",
+      "ms": 357,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(2, 132, 199)",
+        "rgb(2, 132, 199)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 0
+    },
+    {
+      "label": "hover",
+      "ms": 656,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(14, 165, 233)",
+        "rgb(14, 165, 233)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 0
+    },
+    {
+      "label": "pressed",
+      "ms": 850,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(2, 132, 199)",
+        "rgb(2, 132, 199)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 0
+    },
+    {
+      "label": "released",
+      "ms": 1091,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(14, 165, 233)",
+        "rgb(14, 165, 233)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 1
+    },
+    {
+      "label": "restored",
+      "ms": 1298,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(2, 132, 199)",
+        "rgb(2, 132, 199)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 1
+    },
+    {
+      "label": "fast-leave",
+      "ms": 1541,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(2, 132, 199)",
+        "rgb(2, 132, 199)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 1
+    },
+    {
+      "label": "disabled-click",
+      "ms": 1764,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(2, 132, 199)",
+        "rgb(2, 132, 199)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 1
+    },
+    {
+      "label": "space",
+      "ms": 1890,
+      "colors": [
+        "rgb(255, 255, 255)",
+        "rgb(2, 132, 199)",
+        "rgb(2, 132, 199)"
+      ],
+      "rect": [
+        28,
+        90
+      ],
+      "disabledColor": "rgb(2, 132, 199)",
+      "disabledOpacity": "0.5",
+      "nativeDisabled": true,
+      "activations": 2
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+  "viewport": [
+    660,
+    350
+  ],
+  "dpr": 1,
+  "clock": "all ms are relative to fixture startup, read using performance.now() and requestAnimationFrame",
+  "observationDate": "2026-12-03",
+  "engine": "158.0.4370.45",
+  "packageIntegrity": "sha256:8d213fdff247fe42c90a9d613b1f75fc81f91018a5cee532e92e19e3da5478d5",
+  "errors": []
+}

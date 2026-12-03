@@ -1,0 +1,37 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>微交互案例 · 操作实录</title><style>
+:root{font:16px/1.6 "Microsoft YaHei UI","PingFang SC",Arial,sans-serif;color:#21332b;background:#f9faf7}
+*{box-sizing:border-box}body{max-width:1100px;margin:auto;padding:36px clamp(15px,4vw,52px) 80px}
+h1,h2,p{margin:0}h1{font-size:clamp(28px,4vw,46px);letter-spacing:-.04em}h2{font-size:23px;line-height:1.3}
+header p{margin:6px 0 12px;color:#47574e}a{color:#205b46;text-underline-offset:3px}a:focus-visible,video:focus-visible{outline:3px solid #33775c}
+nav{display:flex;gap:7px 22px;flex-wrap:wrap;border-block:1px solid #b9cabe;padding:10px 0;margin-top:19px}
+article{border-bottom:1px solid #ccd5cc;display:grid;grid-template-columns:minmax(215px,.8fr) minmax(0,1.45fr);gap:20px;padding:24px 0;align-items:center}
+.meta,.links,footer{font-size:13px}.meta{color:#59655d;margin:5px 0 12px}.links{margin-top:10px}video{width:100%;display:block;background:#eef1eb;max-height:400px}
+@media(max-width:650px){body{padding-top:20px}article{grid-template-columns:1fr;gap:12px}.meta{margin-bottom:6px}}
+</style><header><h1>微交互操作实录</h1><p>先按正常速度看完整动作，再打开中间帧。片中指针标记用于定位输入时刻。</p>
+<a href="../../assets/microinteraction-lab/index.html">动手试三种节奏</a>　<a href="review.html">给案例写点评</a>　<a href="validation.md">查看验收记录</a>
+</header><nav aria-label="选择交互"><a href="#button">按钮</a> <a href="#switch">开关</a> <a href="#menu">菜单</a> <a href="#dialog">弹窗</a> <a href="#tabs">标签切换</a> <a href="#disclosure">展开收起</a></nav><main><article id="button"><div class="description"><h2>按钮</h2>
+<p class="meta">Shoelace 2.20.1 · 官方组件，本地宿主实录</p><p>留意按住和松开两次变化。禁用按钮保持稳定，点击计数不增加。</p><p class="links"><a href="cases/button/before.png">初态</a>　<a href="cases/button/during.png">触发／中间帧</a>　<a href="cases/button/after.png">操作态</a>　<a href="cases/button/restore.png">恢复态</a></p>
+<p class="links"><a href="cases/button/index.md">案例记录</a>　<a href="cases/button/trace.json">实测数据</a>　<a href="https://shoelace.style/components/button">官方示例</a></p></div>
+<video controls playsinline preload="none" poster="cases/button/before.png" aria-label="按钮，正常速度实录" src="cases/button/normal.webm"></video></article>
+<article id="switch"><div class="description"><h2>开关</h2>
+<p class="meta">Shoelace 2.20.1 · 官方组件，本地宿主实录</p><p>看第二次连续点击。文字与语义先确定，圆点还在半路时就能折返。</p><p class="links"><a href="cases/switch/before.png">初态</a>　<a href="cases/switch/during.png">触发／中间帧</a>　<a href="cases/switch/after.png">操作态</a>　<a href="cases/switch/restore.png">恢复态</a></p>
+<p class="links"><a href="cases/switch/index.md">案例记录</a>　<a href="cases/switch/trace.json">实测数据</a>　<a href="https://shoelace.style/components/switch">官方示例</a></p></div>
+<video controls playsinline preload="none" poster="cases/switch/before.png" aria-label="开关，正常速度实录" src="cases/switch/normal.webm"></video></article>
+<article id="menu"><div class="description"><h2>菜单</h2>
+<p class="meta">Bootstrap 5.3.9 · 官网在线演示实录</p><p>跟着光标找到第一项。短菜单在按钮下方直接出现，点空白处即可继续下一步。</p><p class="links"><a href="cases/menu/before.jpg">初态</a>　<a href="cases/menu/during.jpg">触发／中间帧</a>　<a href="cases/menu/after.jpg">操作态</a>　<a href="cases/menu/restore.jpg">恢复态</a></p>
+<p class="links"><a href="cases/menu/index.md">案例记录</a>　<a href="cases/menu/trace.json">实测数据</a>　<a href="https://getbootstrap.com/docs/5.3/components/dropdowns/#single-button">官方示例</a></p></div>
+<video controls playsinline preload="none" poster="cases/menu/before.jpg" aria-label="菜单，正常速度实录" src="cases/menu/normal.mp4"></video></article>
+<article id="dialog"><div class="description"><h2>弹窗</h2>
+<p class="meta">Bootstrap 5.3.9 · 官网在线演示实录</p><p>先看遮罩，再看窗口。留意退场时再次点入口，以及入场时提前按 Esc 的结果。</p><p class="links"><a href="cases/dialog/before.jpg">初态</a>　<a href="cases/dialog/during.jpg">触发／中间帧</a>　<a href="cases/dialog/after.jpg">操作态</a>　<a href="cases/dialog/restore.jpg">恢复态</a></p>
+<p class="links"><a href="cases/dialog/index.md">案例记录</a>　<a href="cases/dialog/trace.json">实测数据</a>　<a href="https://getbootstrap.com/docs/5.3/components/modal/#live-demo">官方示例</a></p></div>
+<video controls playsinline preload="none" poster="cases/dialog/before.jpg" aria-label="弹窗，正常速度实录" src="cases/dialog/normal.mp4"></video></article>
+<article id="tabs"><div class="description"><h2>标签切换</h2>
+<p class="meta">Shoelace 2.20.1 · 官方组件，本地宿主实录</p><p>看正文最先改变的时刻。再看下划线何时到达最后选中的标签。</p><p class="links"><a href="cases/tabs/before.png">初态</a>　<a href="cases/tabs/during.png">触发／中间帧</a>　<a href="cases/tabs/after.png">操作态</a>　<a href="cases/tabs/restore.png">恢复态</a></p>
+<p class="links"><a href="cases/tabs/index.md">案例记录</a>　<a href="cases/tabs/trace.json">实测数据</a>　<a href="https://shoelace.style/components/tab-group">官方示例</a></p></div>
+<video controls playsinline preload="none" poster="cases/tabs/before.png" aria-label="标签切换，正常速度实录" src="cases/tabs/normal.webm"></video></article>
+<article id="disclosure"><div class="description"><h2>展开收起</h2>
+<p class="meta">Bootstrap 5.3.9 · 官网在线演示实录</p><p>盯着下一行的位置。再看同一标题在展开中被点第二次时，最后停在哪一端。</p><p class="links"><a href="cases/disclosure/before.jpg">初态</a>　<a href="cases/disclosure/during.jpg">触发／中间帧</a>　<a href="cases/disclosure/after.jpg">操作态</a>　<a href="cases/disclosure/restore.jpg">恢复态</a></p>
+<p class="links"><a href="cases/disclosure/index.md">案例记录</a>　<a href="cases/disclosure/trace.json">实测数据</a>　<a href="https://getbootstrap.com/docs/5.3/components/accordion/#flush">官方示例</a></p></div>
+<video controls playsinline preload="none" poster="cases/disclosure/before.jpg" aria-label="展开收起，正常速度实录" src="cases/disclosure/normal.mp4"></video></article></main>
+<script>for(const player of document.querySelectorAll('video'))player.addEventListener('play',()=>{for(const other of document.querySelectorAll('video'))if(other!==player)other.pause()});</script></html>

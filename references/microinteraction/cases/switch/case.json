@@ -1,0 +1,24 @@
+{
+  "number": 2,
+  "name": "Shoelace · 切换开关时圆点与底轨的配合",
+  "component": "开关",
+  "action": "点击轨道打开，再次点击关闭。再点开，在圆点尚未移动到头时点回关闭。",
+  "before": "白色圆点在左端，轨道为灰，原生 checked 为 false。",
+  "after": "白色圆点在右端，蓝色轨道可见，checked 为 true。",
+  "restored": "点击关闭后轨道回灰，圆点回左；从半程反向也回到相同位置。",
+  "transfer": "需要快速反悔的二值偏好可立即提交本地选中态，由圆点位置和轨道在短行程内一起解释变化。",
+  "boundary": "采用默认 medium 尺寸与本地偏好状态。未包含服务器写入、失败回滚或触屏设备时延。",
+  "id": "switch",
+  "url": "https://shoelace.style/components/switch",
+  "source": "Shoelace 2.20.1 官方发行组件，本地取样宿主",
+  "category": "交互与动效",
+  "pageType": "工具界面控件",
+  "observedDate": "2026-12-03",
+  "access": "固定版本 npm 发行包，本地 HTTP 服务，Edge 桌面实测",
+  "extraEvidence": [
+    {
+      "file": "during.png",
+      "caption": "宿主页时钟 374 ms，checked 已改变，圆点与轨道都还在过渡中。"
+    }
+  ]
+}

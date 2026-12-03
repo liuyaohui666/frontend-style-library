@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>布展交接单 · 版本记录</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; background: #f8f5ee; color: #332d28; font: 16px/1.6 "Microsoft YaHei", system-ui, sans-serif }
+  body:has(dialog[open]) { overflow: hidden }
+  main { max-width: 620px; margin: auto; padding: clamp(30px, 8vw, 80px) 22px }
+  h1,h2,h3,p,dl,dd { margin: 0 }
+  h1,h2 { font-family: "Songti SC", SimSun, Georgia, serif }
+  h1 { font-size: clamp(35px, 7vw, 48px); letter-spacing: .03em }
+  h2 { font-size: 24px }
+  .version { color: #6b564a; margin: 4px 0 24px }
+  dl { border-top: 2px solid #51443b; padding: 6px 0 }
+  dl div { display: grid; grid-template-columns: 5.5em 1fr; gap: 10px; padding: 10px 0; border-bottom: 1px solid #d7cfc3 }
+  dt { color: #675d51 }
+  section { margin-top: 36px }
+  .past { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid #b2a799; padding-top: 15px; margin-top: 10px }
+  .past small { display: block; color: #6a5e52 }
+  button,summary { cursor: pointer; font: inherit; -webkit-tap-highlight-color: rgb(117 70 47 / 16%) }
+  button { border: 1px solid #9f9081; border-radius: 5px; color: inherit; background: #fffcf7; min-height: 44px; padding: 7px 13px }
+  button:hover, summary:hover { background: #f0eadf }
+  .primary { color: white; background: #75462f; border-color: #75462f }
+  .primary:hover { background: #613825 }
+  :focus-visible { outline: 3px solid #985433; outline-offset: 3px }
+  dialog { inset: 0; margin: auto; width: min(480px, calc(100vw - 32px)); max-height: 90dvh; padding: 0; overflow: hidden; border: 1px solid #cfc3b3; border-radius: 10px; color: inherit; background: #fffcf7 }
+  dialog[open] { display: flex; flex-direction: column; animation: enter 150ms cubic-bezier(.2,.7,.25,1) both }
+  dialog::backdrop { background: rgb(39 31 25 / 42%) }
+  @keyframes enter { from { transform: translateY(8px); opacity: .88 } to { transform: translateY(0); opacity: 1 } }
+  .body { overflow: auto; padding: 24px; min-height: 0; overscroll-behavior: contain }
+  .body h2 { margin-bottom: 6px }
+  .body > p { color: #574c43 }
+  details { margin-top: 16px; border-top: 1px solid #cabeaf }
+  summary { padding: 10px 3px; font-weight: bold; min-height: 44px }
+  .change { margin: 6px 0 14px; padding-left: 12px; border-left: 2px solid #bbaa97 }
+  .change h3 { font-size: 1rem }
+  .change span { display: inline-block; min-width: 4em; color: #6a5b50 }
+  .actions { padding: 14px 24px max(16px, env(safe-area-inset-bottom)); display: flex; justify-content: end; gap: 10px; border-top: 1px solid #d8d0c4 }
+  @media (max-width: 560px) {
+    dialog { inset: auto 0 0; width: 100%; max-width: 100%; margin: 0; border-radius: 12px 12px 0 0 }
+    .actions button { flex-grow: 1 }
+  }
+  @media (prefers-reduced-motion: reduce) { dialog[open] { animation: none } }
+</style>
+<main>
+  <h1 id="document-title" tabindex="-1">布展交接单</h1>
+  <p class="version" id="current" role="status">当前版本 v3 · 11月24日</p>
+  <dl>
+    <div><dt>交接时间</dt><dd data-value>16:30</dd></div>
+    <div><dt>交接地点</dt><dd data-value>二层展厅东门</dd></div>
+    <div><dt>交接资料</dt><dd>布展清单、设备签收表</dd></div>
+  </dl>
+  <section>
+    <h2>历史版本</h2>
+    <div class="past"><div><strong>v2 · 布展交接单</strong><small>11月18日保存</small></div><button id="preview">预览恢复</button></div>
+  </section>
+</main>
+<dialog id="sheet" aria-labelledby="restore-title" aria-describedby="description">
+  <div class="body">
+    <h2 id="restore-title" tabindex="-1" autofocus>恢复到 v2？</h2>
+    <p id="description">布展交接单的两处内容将恢复为11月18日的记录，并保存为新版本 v4。</p>
+    <details>
+      <summary>改动明细（2 项）</summary>
+      <div class="change"><h3>交接时间</h3><p><span>当前</span>16:30</p><p><span>恢复后</span>14:00</p></div>
+      <div class="change"><h3>交接地点</h3><p><span>当前</span>二层展厅东门</p><p><span>恢复后</span>一层库房</p></div>
+    </details>
+  </div>
+  <div class="actions"><button id="cancel">取消</button><button id="confirm" class="primary">确认恢复</button></div>
+</dialog>
+<script>
+  const sheet = document.querySelector('#sheet');
+  const preview = document.querySelector('#preview');
+  const snapshot = ['14:00', '一层库房'];
+  preview.addEventListener('click', () => {
+    document.querySelector('details').open = true;
+    sheet.showModal();
+    document.querySelector('.body').scrollTop = 0;
+  });
+  document.querySelector('#cancel').addEventListener('click', () => sheet.close());
+  document.querySelector('#confirm').addEventListener('click', () => {
+    document.querySelectorAll('[data-value]').forEach((node, i) => node.textContent = snapshot[i]);
+    document.querySelector('#current').textContent = '当前版本 v4 · 已从 v2 恢复';
+    sheet.close();
+    const done = document.createElement('span');
+    done.textContent = '已恢复';
+    preview.replaceWith(done);
+    document.querySelector('#document-title').focus();
+  });
+</script>
+</html>

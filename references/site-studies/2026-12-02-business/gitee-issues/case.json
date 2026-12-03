@@ -1,0 +1,56 @@
+{
+  "id": "gitee-issues",
+  "name": "Gitee 码云 · OpenHarmony 工单",
+  "url": "https://gitee.com/openharmony/docs/issues",
+  "entryUrl": "https://gitee.com/openharmony/docs/issues",
+  "overviewUrl": "https://gitee.com/openharmony/docs/issues/ICK2J4?from=project-issue",
+  "access": "公开开源项目的中文 Issues 列表与工单详情，可直接浏览。",
+  "scene": "研发协作 / 文档需求与缺陷分拣",
+  "pageType": "公共项目工单列表",
+  "visual": [
+    "白底",
+    "紧凑列表",
+    "浅灰分隔线",
+    "文字导航",
+    "小型线性图标"
+  ],
+  "component": "工单列表的优先级筛选器",
+  "interaction": [
+    "点击",
+    "原位展开",
+    "点击外围收起"
+  ],
+  "composition": "项目名与仓库分区位于上方，第二层是问题搜索和看板入口。列表头左侧按工单状态显示数量，右侧集中放置排序、优先级、标签、负责人等筛选。每行把标题与作者、编号、评论数分成两层。",
+  "action": "在 Issues 列表点击「优先级」，读取选项，点击菜单外部收起。",
+  "before": "状态计数和筛选器共用一行，下方可继续扫描工单。",
+  "after": "「优先级」正下方出现紧凑的选项菜单，附近的筛选器和工单没有挪位。",
+  "restored": "点击栏外后菜单收起，列表位置及工单状态保持原位。",
+  "transfer": "当研发负责人要浏览几十条需求、仅偶尔按优先级缩小范围时，可将低频条件收成列表头内的文本菜单。",
+  "boundary": "多个条件需要频繁组合或必须清楚说明筛选结果时，应显示当前生效的条件。",
+  "prompt": "这种把优先级和负责人等条件收进表头小菜单的做法，你愿意保留在哪些工单页？",
+  "overviewCaption": "同一仓库的一条文档需求，打开后可阅读需求正文及工单属性。",
+  "crop": {
+    "x": 860,
+    "y": 220,
+    "width": 545,
+    "height": 365
+  },
+  "category": "互联网工作台",
+  "browser": "Microsoft Edge 158（Chromium，zh-CN）",
+  "viewport": "1440 × 900，DPR 1",
+  "recordedReview": {
+    "style": "留整页",
+    "check": "待核",
+    "note": ""
+  },
+  "reviewSource": {
+    "type": "用户填写的观察册表单",
+    "file": "../user-review.json",
+    "exportedAt": "2026-12-02T07:34:37.721Z"
+  },
+  "reviewScope": "整页参考，研发协作中的公开工单列表、筛选入口与工单详情。",
+  "status": "留整页",
+  "number": 8,
+  "captureDate": "2026-12-02",
+  "resource": "原站实拍"
+}

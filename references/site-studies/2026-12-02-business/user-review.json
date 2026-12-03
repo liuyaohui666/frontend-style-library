@@ -1,0 +1,106 @@
+{
+  "collection": "企业官网与工作系统观察册",
+  "exportedAt": "2026-12-02T07:34:37.721Z",
+  "reviews": [
+    {
+      "number": 1,
+      "id": "huawei",
+      "category": "公司官网",
+      "name": "华为集团",
+      "url": "https://www.huawei.com/cn/",
+      "style": "留整页",
+      "check": "待核",
+      "note": ""
+    },
+    {
+      "number": 2,
+      "id": "catl",
+      "category": "公司官网",
+      "name": "宁德时代",
+      "url": "https://www.catl.com/",
+      "style": "专项保留",
+      "check": "待核",
+      "note": "特色网站"
+    },
+    {
+      "number": 3,
+      "id": "feishu-base",
+      "category": "产品介绍",
+      "name": "飞书多维表格",
+      "url": "https://www.feishu.cn/product/base",
+      "style": "留整页",
+      "check": "待核",
+      "note": ""
+    },
+    {
+      "number": 4,
+      "id": "apple-macbook-air",
+      "category": "产品介绍",
+      "name": "Apple 中国 · MacBook Air",
+      "url": "https://www.apple.com.cn/macbook-air/",
+      "style": "留整页",
+      "check": "待核",
+      "note": ""
+    },
+    {
+      "number": 5,
+      "id": "openproject",
+      "category": "公司管理系统",
+      "name": "OpenProject",
+      "url": "https://community.openproject.org/projects/openproject/work_packages",
+      "style": "专项保留",
+      "check": "待核",
+      "note": "作为工作台的一种方向"
+    },
+    {
+      "number": 6,
+      "id": "orangehrm",
+      "category": "公司管理系统",
+      "name": "OrangeHRM",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList",
+      "style": "专项保留",
+      "check": "待核",
+      "note": "可作为工作台一种方向参考，但整体不是很完美"
+    },
+    {
+      "number": 7,
+      "id": "snipe-it",
+      "category": "公司管理系统",
+      "name": "Snipe-IT",
+      "url": "https://demo.snipeitapp.com/hardware/1",
+      "style": "专项保留",
+      "check": "待核",
+      "note": "很好，"
+    },
+    {
+      "number": 8,
+      "id": "gitee-issues",
+      "category": "互联网工作台",
+      "name": "Gitee 码云 · OpenHarmony 工单",
+      "url": "https://gitee.com/openharmony/docs/issues",
+      "style": "留整页",
+      "check": "待核",
+      "note": ""
+    },
+    {
+      "number": 9,
+      "id": "matomo-analytics",
+      "category": "互联网工作台",
+      "name": "Matomo · 网站分析报表",
+      "url": "https://demo.matomo.cloud/index.php?module=CoreHome&action=index&idSite=3&period=day&date=yesterday#?period=day&date=yesterday&category=Dashboard_Dashboard&subcategory=1",
+      "style": "留整页",
+      "check": "待核",
+      "note": ""
+    },
+    {
+      "number": 10,
+      "id": "excalidraw-board",
+      "category": "互联网工作台",
+      "name": "Excalidraw · 团队白板",
+      "url": "https://excalidraw.com/",
+      "style": "不采纳",
+      "check": "待核",
+      "note": ""
+    }
+  ]
+}

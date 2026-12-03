@@ -1,0 +1,811 @@
+{
+  "timings": {
+    "indicator": [
+      "translate, width",
+      "0.15s, 0.15s",
+      "ease, ease",
+      "0s, 0s"
+    ]
+  },
+  "marks": [
+    {
+      "ms": 279,
+      "text": "指针进入 · 空白"
+    },
+    {
+      "ms": 338,
+      "text": "指针进入 · sl-tab-2"
+    },
+    {
+      "ms": 339,
+      "text": "pointerdown · settings"
+    },
+    {
+      "ms": 340,
+      "text": "pointerup · settings"
+    },
+    {
+      "ms": 340,
+      "text": "click · settings"
+    },
+    {
+      "ms": 340,
+      "text": "sl-tab-show · settings"
+    },
+    {
+      "ms": 589,
+      "text": "指针进入 · sl-tab-1"
+    },
+    {
+      "ms": 590,
+      "text": "pointerdown · recent"
+    },
+    {
+      "ms": 590,
+      "text": "pointerup · recent"
+    },
+    {
+      "ms": 590,
+      "text": "click · recent"
+    },
+    {
+      "ms": 590,
+      "text": "sl-tab-show · recent"
+    },
+    {
+      "ms": 839,
+      "text": "指针进入 · sl-tab-3"
+    },
+    {
+      "ms": 840,
+      "text": "pointerdown · log"
+    },
+    {
+      "ms": 840,
+      "text": "pointerup · log"
+    },
+    {
+      "ms": 840,
+      "text": "click · log"
+    },
+    {
+      "ms": 840,
+      "text": "sl-tab-show · log"
+    },
+    {
+      "ms": 881,
+      "text": "指针进入 · sl-tab-2"
+    },
+    {
+      "ms": 882,
+      "text": "pointerdown · settings"
+    },
+    {
+      "ms": 882,
+      "text": "pointerup · settings"
+    },
+    {
+      "ms": 882,
+      "text": "click · settings"
+    },
+    {
+      "ms": 882,
+      "text": "sl-tab-show · settings"
+    },
+    {
+      "ms": 1099,
+      "text": "keydown · ArrowRight"
+    },
+    {
+      "ms": 1101,
+      "text": "sl-tab-show · log"
+    }
+  ],
+  "states": [
+    {
+      "ms": 2,
+      "selected": [
+        "recent"
+      ],
+      "visible": [
+        "recent"
+      ],
+      "indicatorXYWidth": [
+        28,
+        96
+      ],
+      "translate": "0px"
+    },
+    {
+      "ms": 344,
+      "selected": [
+        "settings"
+      ],
+      "visible": [
+        "settings"
+      ],
+      "indicatorXYWidth": [
+        28,
+        96
+      ],
+      "translate": "0px"
+    },
+    {
+      "ms": 360,
+      "selected": [
+        "settings"
+      ],
+      "visible": [
+        "settings"
+      ],
+      "indicatorXYWidth": [
+        38.67,
+        96
+      ],
+      "translate": "10.6659px"
+    },
+    {
+      "ms": 377,
+      "selected": [
+        "settings"
+      ],
+      "visible": [
+        "settings"
+      ],
+      "indicatorXYWidth": [
+        61.21,
+        96
+      ],
+      "translate": "33.2131px"
+    },
+    {
+      "ms": 394,
+      "selected": [
+        "settings"
+      ],
+      "visible": [
+        "settings"
+      ],
+      "indicatorXYWidth": [
+        83.32,
+        96
+      ],
+      "translate": "55.3159px"
+    },
+    {
+      "ms": 411,
+      "selected": [
+        "settings"
+      ],
+      "visible": [
+        "settings"
+      ],
+      "indicatorXYWidth": [
+        99.2,
+        96
+      ],
+      "translate": "71.1997px"
+    },
+    {
+      "ms": 427,
+      "selected": [
+        "settings"
+      ],
+      "visible": [
+        "settings"
+      ],
+      "indicatorXYWidth": [
+        109.87,
+        96
+      ],
+      "translate": "81.8685px"
+    },
+    {
+      "ms": 444,
+      "selected": [
+        "settings"
+      ],
+      "visible": [
+        "settings"
+      ],
+      "indicatorXYWidth": [
+        116.79,
+        96
+      ],
+      "translate": "88.7926px"
+    },
+    {
+      "ms": 461,
+      "selected": [
+        "settings"
+      ],
+      "visible": [
+        "settings"
+      ],
+      "indicatorXYWidth": [
+        121.08,
+        96
+      ],
+      "translate": "93.0752px"
+    },
+    {
+      "ms": 477,
+      "selected": [
+        "settings"
+      ],
+      "visible": [
+        "settings"
+      ],
+      "indicatorXYWidth": [
+        123.33,
+        96
+      ],
+      "translate": "95.3294px"
+    },
+    {
+      "ms": 494,
+      "selected": [
+        "settings"
+      ],
+      "visible": [
+        "settings"
+      ],
+      "indicatorXYWidth": [
+        124,
+        96
+      ],
+      "translate": "96px"
+    },
+    {
+      "ms": 594,
+      "selected": [
+        "recent"
+      ],
+      "visible": [
+        "recent"
+      ],
+      "indicatorXYWidth": [
+        124,
+        96
+      ],
+      "translate": "96px"
+    },
+    {
+      "ms": 611,
+      "selected": [
+        "recent"
+      ],
+      "visible": [
+        "recent"
+      ],
+      "indicatorXYWidth": [
+        113.23,
+        96
+      ],
+      "translate": "85.2267px"
+    },
+    {
+      "ms": 627,
+      "selected": [
+        "recent"
+      ],
+      "visible": [
+        "recent"
+      ],
+      "indicatorXYWidth": [
+        90.79,
+        96
+      ],
+      "translate": "62.7854px"
+    },
+    {
+      "ms": 644,
+      "selected": [
+        "recent"
+      ],
+      "visible": [
+        "recent"
+      ],
+      "indicatorXYWidth": [
+        68.68,
+        96
+      ],
+      "translate": "40.683px"
+    },
+    {
+      "ms": 661,
+      "selected": [
+        "recent"
+      ],
+      "visible": [
+        "recent"
+      ],
+      "indicatorXYWidth": [
+        52.8,
+        96
+      ],
+      "translate": "24.7995px"
+    },
+    {
+      "ms": 678,
+      "selected": [
+        "recent"
+      ],
+      "visible": [
+        "recent"
+      ],
+      "indicatorXYWidth": [
+        42.18,
+        96
+      ],
+      "translate": "14.1826px"
+    },
+    {
+      "ms": 694,
+      "selected": [
+        "recent"
+      ],
+      "visible": [
+        "recent"
+      ],
+      "indicatorXYWidth": [
+        35.21,
+        96
+      ],
+      "translate": "7.20702px"
+    },
+    {
+      "ms": 711,
+      "selected": [
+        "recent"
+      ],
+      "visible": [
+        "recent"
+      ],
+      "indicatorXYWidth": [
+        30.92,
+        96
+      ],
+      "translate": "2.92464px"
+    },
+    {
+      "ms": 727,
+      "selected": [
+        "recent"
+      ],
+      "visible": [
+        "recent"
+      ],
+      "indicatorXYWidth": [
+        28.68,
+        96
+      ],
+      "translate": "0.678902px"
+    },
+    {
+      "ms": 744,
+      "selected": [
+        "recent"
+      ],
+      "visible": [
+        "recent"
+      ],
+      "indicatorXYWidth": [
+        28,
+        96
+      ],
+      "translate": "0px"
+    },
+    {
+      "ms": 844,
+      "selected": [
+        "log"
+      ],
+      "visible": [
+        "log"
+      ],
+      "indicatorXYWidth": [
+        28,
+        96
+      ],
+      "translate": "0px"
+    },
+    {
+      "ms": 861,
+      "selected": [
+        "log"
+      ],
+      "visible": [
+        "log"
+      ],
+      "indicatorXYWidth": [
+        49.6,
+        92.84
+      ],
+      "translate": "21.5979px"
+    },
+    {
+      "ms": 877,
+      "selected": [
+        "log"
+      ],
+      "visible": [
+        "log"
+      ],
+      "indicatorXYWidth": [
+        94.5,
+        86.3
+      ],
+      "translate": "66.4991px"
+    },
+    {
+      "ms": 894,
+      "selected": [
+        "settings"
+      ],
+      "visible": [
+        "settings"
+      ],
+      "indicatorXYWidth": [
+        97.87,
+        86.3
+      ],
+      "translate": "69.8657px"
+    },
+    {
+      "ms": 911,
+      "selected": [
+        "settings"
+      ],
+      "visible": [
+        "settings"
+      ],
+      "indicatorXYWidth": [
+        104.74,
+        91.64
+      ],
+      "translate": "76.7374px"
+    },
+    {
+      "ms": 928,
+      "selected": [
+        "settings"
+      ],
+      "visible": [
+        "settings"
+      ],
+      "indicatorXYWidth": [
+        111.52,
+        95.12
+      ],
+      "translate": "83.5226px"
+    },
+    {
+      "ms": 945,
+      "selected": [
+        "settings"
+      ],
+      "visible": [
+        "settings"
+      ],
+      "indicatorXYWidth": [
+        116.37,
+        95.98
+      ],
+      "translate": "88.3719px"
+    },
+    {
+      "ms": 961,
+      "selected": [
+        "settings"
+      ],
+      "visible": [
+        "settings"
+      ],
+      "indicatorXYWidth": [
+        119.65,
+        96
+      ],
+      "translate": "91.6528px"
+    },
+    {
+      "ms": 978,
+      "selected": [
+        "settings"
+      ],
+      "visible": [
+        "settings"
+      ],
+      "indicatorXYWidth": [
+        121.79,
+        96
+      ],
+      "translate": "93.7923px"
+    },
+    {
+      "ms": 995,
+      "selected": [
+        "settings"
+      ],
+      "visible": [
+        "settings"
+      ],
+      "indicatorXYWidth": [
+        123.11,
+        96
+      ],
+      "translate": "95.1053px"
+    },
+    {
+      "ms": 1011,
+      "selected": [
+        "settings"
+      ],
+      "visible": [
+        "settings"
+      ],
+      "indicatorXYWidth": [
+        123.8,
+        96
+      ],
+      "translate": "95.7958px"
+    },
+    {
+      "ms": 1028,
+      "selected": [
+        "settings"
+      ],
+      "visible": [
+        "settings"
+      ],
+      "indicatorXYWidth": [
+        124,
+        96
+      ],
+      "translate": "96px"
+    },
+    {
+      "ms": 1111,
+      "selected": [
+        "log"
+      ],
+      "visible": [
+        "log"
+      ],
+      "indicatorXYWidth": [
+        124,
+        96
+      ],
+      "translate": "96px"
+    },
+    {
+      "ms": 1128,
+      "selected": [
+        "log"
+      ],
+      "visible": [
+        "log"
+      ],
+      "indicatorXYWidth": [
+        134.79,
+        92.84
+      ],
+      "translate": "106.795px"
+    },
+    {
+      "ms": 1144,
+      "selected": [
+        "log"
+      ],
+      "visible": [
+        "log"
+      ],
+      "indicatorXYWidth": [
+        157.1,
+        86.34
+      ],
+      "translate": "129.098px"
+    },
+    {
+      "ms": 1161,
+      "selected": [
+        "log"
+      ],
+      "visible": [
+        "log"
+      ],
+      "indicatorXYWidth": [
+        179.34,
+        79.84
+      ],
+      "translate": "151.34px"
+    },
+    {
+      "ms": 1178,
+      "selected": [
+        "log"
+      ],
+      "visible": [
+        "log"
+      ],
+      "indicatorXYWidth": [
+        195.22,
+        75.22
+      ],
+      "translate": "167.216px"
+    },
+    {
+      "ms": 1195,
+      "selected": [
+        "log"
+      ],
+      "visible": [
+        "log"
+      ],
+      "indicatorXYWidth": [
+        205.83,
+        72.13
+      ],
+      "translate": "177.828px"
+    },
+    {
+      "ms": 1212,
+      "selected": [
+        "log"
+      ],
+      "visible": [
+        "log"
+      ],
+      "indicatorXYWidth": [
+        212.8,
+        70.09
+      ],
+      "translate": "184.8px"
+    },
+    {
+      "ms": 1228,
+      "selected": [
+        "log"
+      ],
+      "visible": [
+        "log"
+      ],
+      "indicatorXYWidth": [
+        217.08,
+        68.84
+      ],
+      "translate": "189.079px"
+    },
+    {
+      "ms": 1245,
+      "selected": [
+        "log"
+      ],
+      "visible": [
+        "log"
+      ],
+      "indicatorXYWidth": [
+        219.32,
+        68.19
+      ],
+      "translate": "191.323px"
+    },
+    {
+      "ms": 1261,
+      "selected": [
+        "log"
+      ],
+      "visible": [
+        "log"
+      ],
+      "indicatorXYWidth": [
+        220,
+        68
+      ],
+      "translate": "192px"
+    }
+  ],
+  "checkpoints": [
+    {
+      "label": "before",
+      "ms": 285,
+      "selected": [
+        "recent"
+      ],
+      "visible": [
+        "recent"
+      ],
+      "indicatorXYWidth": [
+        28,
+        96
+      ],
+      "translate": "0px"
+    },
+    {
+      "label": "second",
+      "ms": 564,
+      "selected": [
+        "settings"
+      ],
+      "visible": [
+        "settings"
+      ],
+      "indicatorXYWidth": [
+        124,
+        96
+      ],
+      "translate": "96px"
+    },
+    {
+      "label": "first",
+      "ms": 814,
+      "selected": [
+        "recent"
+      ],
+      "visible": [
+        "recent"
+      ],
+      "indicatorXYWidth": [
+        28,
+        96
+      ],
+      "translate": "0px"
+    },
+    {
+      "label": "before-reverse",
+      "ms": 880,
+      "selected": [
+        "log"
+      ],
+      "visible": [
+        "log"
+      ],
+      "indicatorXYWidth": [
+        94.5,
+        86.3
+      ],
+      "translate": "66.4991px"
+    },
+    {
+      "label": "after-reverse",
+      "ms": 1098,
+      "selected": [
+        "settings"
+      ],
+      "visible": [
+        "settings"
+      ],
+      "indicatorXYWidth": [
+        124,
+        96
+      ],
+      "translate": "96px"
+    },
+    {
+      "label": "arrow-right",
+      "ms": 1283,
+      "selected": [
+        "log"
+      ],
+      "visible": [
+        "log"
+      ],
+      "indicatorXYWidth": [
+        220,
+        68
+      ],
+      "translate": "192px"
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+  "viewport": [
+    660,
+    350
+  ],
+  "dpr": 1,
+  "clock": "all ms are relative to fixture startup, read using performance.now() and requestAnimationFrame",
+  "observationDate": "2026-12-03",
+  "engine": "158.0.4370.45",
+  "packageIntegrity": "sha256:8d213fdff247fe42c90a9d613b1f75fc81f91018a5cee532e92e19e3da5478d5",
+  "errors": []
+}

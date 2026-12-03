@@ -1,0 +1,51 @@
+{
+  "category": "公司管理系统",
+  "browser": "Microsoft Edge 158（桌面）",
+  "viewport": "1440 × 900，DPR 1",
+  "crop": "桌面完整视口，三帧保留相同取景。",
+  "date": "2026-12-02",
+  "status": "专项保留",
+  "id": "openproject",
+  "name": "OpenProject",
+  "url": "https://community.openproject.org/projects/openproject/work_packages",
+  "entryUrl": "https://community.openproject.org/projects/openproject/work_packages",
+  "access": "OpenProject 官方社区的公开项目，访客可以直接浏览真实工作包与筛选面板。",
+  "scene": "研发项目管理／任务分派与跟踪",
+  "pageType": "工作包列表／项目任务详情",
+  "visual": [
+    "紧凑表格",
+    "侧栏已保存视图",
+    "工具栏条件计数"
+  ],
+  "component": "带生效条件计数的筛选按钮",
+  "interaction": [
+    "展开条件面板",
+    "查看现有规则",
+    "收起面板"
+  ],
+  "composition": "左栏列出常用查询，右侧按编号、主题、类型、状态、经办人排成表格。筛选按钮紧邻项目范围和基线选择器。",
+  "action": "打开 All open 视图，点右上的 Filter 1，读出 Status 的当前规则，再点同一按钮收起。",
+  "before": "表格可见，Filter 按钮旁显示数字 1。",
+  "after": "工具栏下方出现文本搜索、Status 以及 Add filter。Status 明示 open (to-do + in progress)，解释了按钮上的 1；原表格下移。",
+  "restored": "收起面板后行列表回到原位，工具栏的 1 仍表示原规则生效。",
+  "transfer": "工单、采购跟进和项目任务列表可用这一模式说明当前结果受几个规则约束；适合用户常需核查筛选条件的系统。",
+  "boundary": "计数应与实际生效的规则同步。只展示快捷搜索框时，用数字表示筛选条件反而会模糊含义。",
+  "prompt": "是否保留「按钮上显示规则数，展开后看见规则全文」这一做法？",
+  "overviewCaption": "工作包 AA-20 的详情将问题说明放在主栏，Activity 时间线在右侧列出字段变更与日期。",
+  "overviewUrl": "https://community.openproject.org/projects/OP/work_packages/AA-20/activity",
+  "contextUrl": "https://community.openproject.org/projects/openproject/work_packages",
+  "recordedReview": {
+    "style": "专项保留",
+    "check": "待核",
+    "note": "作为工作台的一种方向"
+  },
+  "reviewSource": {
+    "type": "用户填写的观察册表单",
+    "file": "../user-review.json",
+    "exportedAt": "2026-12-02T07:34:37.721Z"
+  },
+  "reviewScope": "工作台方向之一。可回看项目的工作包列表、筛选区与详情视图。",
+  "number": 5,
+  "captureDate": "2026-12-02",
+  "resource": "原站实拍"
+}

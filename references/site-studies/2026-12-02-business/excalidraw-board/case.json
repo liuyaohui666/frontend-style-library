@@ -1,0 +1,55 @@
+{
+  "id": "excalidraw-board",
+  "name": "Excalidraw · 团队白板",
+  "url": "https://excalidraw.com/",
+  "entryUrl": "https://excalidraw.com/",
+  "access": "官方白板的匿名中文编辑器。流程图由本轮在临时浏览器里手工绘制，属于本地样例；没有创建协作房间。",
+  "scene": "团队协作 / 梳理需求评审流程",
+  "pageType": "可编辑的无限画布",
+  "visual": [
+    "白底画布",
+    "浮动工具栏",
+    "线性图标",
+    "手绘线条",
+    "按需显示属性"
+  ],
+  "component": "选中对象后出现的属性面板与画布控制点",
+  "interaction": [
+    "点击选中",
+    "上下文属性",
+    "Esc 取消"
+  ],
+  "composition": "中央为可自由排布的画布，绘图工具位于顶部。选中形状时，属性面板从左边出现；手柄直接叠在所选对象上。",
+  "action": "点击中间「产品评审」矩形边缘，观察对象的控制点和左侧属性；按 Esc 取消选中。",
+  "before": "未选中形状时，左侧留给画布，工作区保留线条和流程文字。",
+  "after": "矩形外出现选框和控制点，左侧展示所选对象的描边、背景、边框等设置。",
+  "restored": "按 Esc 取消后，选框与属性面板消失，本地绘制的流程保持原样。",
+  "transfer": "白板、标注工具和流程设计器需要让用户在操作对象的同时保留上下文时，可用选择状态驱动属性面板。",
+  "boundary": "本次只验证匿名本地编辑，协同光标、成员权限、共享历史需要另行观察。",
+  "prompt": "你想保留整套白板布局，还是只保留选中对象时才出现的属性面板？",
+  "overviewCaption": "选中连接线后的编辑视图，左栏切换为线条和箭头相关设置。",
+  "crop": {
+    "x": 0,
+    "y": 74,
+    "width": 1200,
+    "height": 650
+  },
+  "category": "互联网工作台",
+  "browser": "Microsoft Edge 158（Chromium，zh-CN）",
+  "viewport": "1440 × 900，DPR 1",
+  "recordedReview": {
+    "style": "不采纳",
+    "check": "待核",
+    "note": ""
+  },
+  "reviewSource": {
+    "type": "用户填写的观察册表单",
+    "file": "../user-review.json",
+    "exportedAt": "2026-12-02T07:34:37.721Z"
+  },
+  "reviewScope": "本次白板案例不采纳。",
+  "status": "不采纳",
+  "number": 10,
+  "captureDate": "2026-12-02",
+  "resource": "原站实拍"
+}

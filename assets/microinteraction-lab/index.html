@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN" data-mode="subtle">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>微交互练习 · 前端风格库</title>
+  <link rel="stylesheet" href="lab.css">
+  <script defer src="lab.js"></script>
+</head>
+<body>
+<div id="workspace">
+  <header class="intro">
+    <p class="source">前端风格库　/　自制教学示例　·　<a href="../../references/microinteraction/watch.html">查看原速案例</a></p>
+    <h1>微交互练习</h1>
+    <p>选一种节奏，在同一个控件上连续操作。再换一种，留意哪一刻看见反馈、哪一刻已经可以做下一步。</p>
+  </header>
+  <div class="mode-bar">
+    <div class="mode-inner">
+      <fieldset class="modes">
+        <legend>对照模式</legend>
+        <div class="mode-options">
+          <label><input id="mode-direct" type="radio" name="mode" value="direct"><span>直接切换</span></label>
+          <label><input id="mode-subtle" type="radio" name="mode" value="subtle" checked><span>克制过渡</span></label>
+          <label><input id="mode-strong" type="radio" name="mode" value="strong"><span>过慢对照</span></label>
+        </div>
+      </fieldset>
+      <p id="mode-hint" class="mode-hint" role="status"></p>
+    </div>
+  </div>
+  <main>
+    <section class="exercise" aria-labelledby="button-title">
+      <div><h2 id="button-title">按钮</h2><p class="task">保存当前工作版本</p></div>
+      <div class="sample">
+        <div class="line"><button id="action" type="button" class="primary feedback">保存快照</button><span class="result" role="status">已保存 <b id="action-count">0</b> 份</span></div>
+        <label class="small-check"><input id="disable-action" type="checkbox">设为只读</label>
+      </div>
+      <p class="why">快速移入、按住、松开，再打开只读。短暂的底色变化就能提示按压，保存次数应在松手时更新。</p>
+    </section>
+    <section class="exercise" aria-labelledby="switch-title">
+      <div><h2 id="switch-title">开关</h2><p class="task">调整审阅提醒</p></div>
+      <div class="sample"><div class="switch-row"><span id="switch-label">接收提醒</span><button type="button" id="notify-switch" class="switch-track" role="switch" aria-checked="false" aria-labelledby="switch-label"><span class="switch-thumb"></span></button><span id="switch-state" class="result" aria-hidden="true">已关闭</span></div></div>
+      <p class="why">打开后立刻关掉。圆点能交代同一开关的两端，文字和选中状态要先跟上输入。</p>
+    </section>
+    <section class="exercise" aria-labelledby="menu-title">
+      <div><h2 id="menu-title">菜单</h2><p class="task">选择交付格式</p></div>
+      <div class="sample"><div class="line">
+        <div class="menu-anchor" id="menu-anchor">
+          <button type="button" id="menu-trigger" class="control with-icon" aria-haspopup="menu" aria-expanded="false" aria-controls="menu">选择格式 <span class="chevron" aria-hidden="true"></span></button>
+          <div id="menu" class="menu-panel" role="menu" aria-label="交付格式" data-open="false" aria-hidden="true" inert>
+            <button type="button" role="menuitem" tabindex="-1">CSV</button><button type="button" role="menuitem" tabindex="-1">JSON</button><button type="button" role="menuitem" tabindex="-1">XLSX</button>
+          </div>
+        </div>
+        <span class="result" id="menu-result" role="status">当前为 CSV</span>
+      </div></div>
+      <p class="why">打开菜单，点击外面，再立即打开。菜单贴着触发器出现，短距离就能交代来源，退出时应让出点击。</p>
+    </section>
+    <section class="exercise" aria-labelledby="dialog-title-row">
+      <div><h2 id="dialog-title-row">弹窗</h2><p class="task">编辑交接备注</p></div>
+      <div class="sample"><button type="button" id="dialog-trigger" class="control" aria-haspopup="dialog" aria-controls="dialog">编辑备注</button><p class="result note-result" id="dialog-result" role="status">等待设计复核。</p></div>
+      <p class="why">打开后按 Esc，再立即打开。遮罩说明注意力转入窗口。退出时焦点应回到原处，接着就能操作。</p>
+    </section>
+    <section class="exercise" aria-labelledby="tabs-title">
+      <div><h2 id="tabs-title">标签切换</h2><p class="task">查阅交付资料</p></div>
+      <div class="sample tabs-sample">
+        <div class="tab-rail" id="tabs" role="tablist" aria-label="交付资料">
+          <button type="button" id="tab-0" role="tab" aria-selected="true" aria-controls="panel-0" tabindex="0">文件</button>
+          <button type="button" id="tab-1" role="tab" aria-selected="false" aria-controls="panel-1" tabindex="-1">审阅</button>
+          <button type="button" id="tab-2" role="tab" aria-selected="false" aria-controls="panel-2" tabindex="-1">记录</button>
+          <span id="tab-marker" class="tab-marker" aria-hidden="true"></span>
+        </div>
+        <div id="panel-0" class="tab-panel" role="tabpanel" aria-labelledby="tab-0" tabindex="0">组件标注稿<span>版本 3</span></div>
+        <div id="panel-1" class="tab-panel" role="tabpanel" aria-labelledby="tab-1" tabindex="0" hidden>等待视觉复核<span>1 项</span></div>
+        <div id="panel-2" class="tab-panel" role="tabpanel" aria-labelledby="tab-2" tabindex="0" hidden>已更新交接说明<span>今天</span></div>
+      </div>
+      <p class="why">用左右方向键连续换栏。标记交代当前位置，熟悉的短内容可以立即可读，反复切换时尤其明显。</p>
+    </section>
+    <section class="exercise" aria-labelledby="fold-title">
+      <div><h2 id="fold-title">展开收起</h2><p class="task">核对交接要求</p></div>
+      <div class="sample">
+        <button type="button" id="disclosure-trigger" class="disclosure-trigger with-icon" aria-expanded="false" aria-controls="disclosure-panel">查看交付要求<span class="chevron" aria-hidden="true"></span></button>
+        <div id="disclosure-panel" class="disclosure-box" role="region" aria-labelledby="disclosure-trigger" aria-hidden="true" data-open="false" inert><div class="clip"><div class="fold-content">
+          <p>保留源文件、导出稿及版本说明。文件名需含项目代号和日期，便于复核时定位。</p>
+          <label class="small-check"><input id="fold-check" type="checkbox">已核对命名</label>
+        </div></div></div>
+        <p id="following-row" class="following-row">下一项<span>核对附件</span></p>
+      </div>
+      <p class="why">在展开途中再次点击，同时观察“下一项”。展开要为正文让出真实空间；关闭后，隐藏的复选框应退出键盘顺序。</p>
+    </section>
+  </main>
+</div>
+<div id="dialog-layer" class="dialog-layer" data-open="false" aria-hidden="true" inert>
+  <div class="dialog-backdrop"></div>
+  <section id="dialog" class="dialog-sheet" role="dialog" aria-modal="true" aria-labelledby="dialog-title">
+    <h2 id="dialog-title">编辑交接备注</h2>
+    <label for="dialog-note">备注</label>
+    <textarea id="dialog-note" rows="3" maxlength="160"></textarea>
+    <div class="dialog-actions"><button type="button" class="control" id="dialog-close">取消</button><button type="button" class="primary" id="dialog-accept">保存备注</button></div>
+  </section>
+</div>
+</body>
+</html>

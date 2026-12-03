@@ -1,0 +1,27 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shoelace 2.20.1 · Button</title>
+<style>*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;color:#27282d;margin:0;padding:28px;background:white}h1{font:600 21px/1.4 system-ui,sans-serif;margin:0}header p{font-size:13px;color:#565963;margin:5px 0}main{margin:26px 0;padding:24px 0;border-block:1px solid #dfe1e5;min-height:103px}footer{font:13px/1.65 system-ui,sans-serif;color:#40434a}#instrument{position:fixed;right:18px;bottom:12px;left:28px;font:12px/1.4 Consolas,monospace;display:flex;justify-content:space-between;color:#554e43}#cursor{position:fixed;display:none;z-index:20;pointer-events:none;width:12px;height:12px;border:2px solid #903703;border-radius:50%;transform:translate(-50%,-50%)}#cursor[data-down="true"]{border-width:4px}</style>
+<header><h1>Shoelace · Button</h1><p>官方发行组件 2.20.1　/　本地取样宿主</p></header><main><sl-button id="primary" variant="primary">保留修改</sl-button> <sl-button id="disabled" variant="primary" disabled>保留修改（禁用）</sl-button></main><footer id="result"></footer>
+<div id="cursor" aria-hidden="true"></div><div id="instrument" aria-hidden="true"><span id="event">等待输入</span><span id="clock"></span></div>
+<script type="module">
+const cdn = new URLSearchParams(location.search).has("local") ? "/package/cdn/" : "https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/";
+const link=document.createElement("link");link.rel="stylesheet";link.href=cdn+"themes/light.css";
+const loaded=new Promise((resolve,reject)=>{link.onload=resolve;link.onerror=reject});document.head.append(link);
+await Promise.all([loaded,... "button".split(",").map(n=>import(cdn+"components/"+n+"/"+n+".js"))]);
+await Promise.all([...document.querySelectorAll("main *")].map(e=>e.updateComplete));
+const cursor=document.querySelector("#cursor"),status=document.querySelector("#event"),clock=document.querySelector("#clock");
+window.marks=[];window.timeOrigin=performance.now();const now=()=>Math.round(performance.now()-timeOrigin);
+function mark(text){const at=now();window.marks.push({ms:at,text});status.textContent=at+" ms · "+text;}
+for(const type of ["pointerdown","pointerup","click","keydown","sl-change","sl-tab-show"]){
+ document.addEventListener(type,e=>{const host=e.composedPath().find(n=>n.localName?.startsWith("sl-"));if(!host)return;
+ if(type==="pointerdown"||type==="pointerup")cursor.dataset.down=String(type==="pointerdown");
+ mark(type+" · "+(e.key || e.detail?.name || host.getAttribute("panel") || host.id || host.localName));},true);
+}
+let last=null;document.addEventListener("pointermove",e=>{cursor.style.display="block";cursor.style.left=e.clientX+"px";cursor.style.top=e.clientY+"px";
+ const host=e.composedPath().find(n=>n.localName?.startsWith("sl-"));const target=host?.id || host?.getAttribute("panel") || "空白";
+ if(target!==last){mark("指针进入 · "+target);last=target;}});
+function tick(){clock.textContent=now()+" ms";requestAnimationFrame(tick)}tick();
+let activated=0;window.activationCount=()=>activated;
+if("button"==="button"){const result=document.getElementById("result");const update=()=>result.textContent="宿主收到的按钮激活次数　"+activated;update();
+ document.getElementById("primary").addEventListener("click",()=>{activated++;update()});document.getElementById("disabled").addEventListener("click",()=>{activated++;update()});}
+window.fixtureReady=true;
+</script></html>

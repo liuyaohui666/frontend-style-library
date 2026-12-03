@@ -1,0 +1,56 @@
+{
+  "id": "matomo-analytics",
+  "name": "Matomo · 网站分析报表",
+  "entryUrl": "https://demo.matomo.cloud/",
+  "url": "https://demo.matomo.cloud/index.php?module=CoreHome&action=index&idSite=3&period=day&date=yesterday#?period=day&date=yesterday&category=Dashboard_Dashboard&subcategory=1",
+  "overviewUrl": "https://demo.matomo.cloud/index.php?module=CoreHome&action=index&idSite=3&period=day&date=yesterday#?period=day&date=yesterday&category=General_Visitors&subcategory=Live_VisitorLog",
+  "access": "Matomo Cloud 官方公开演示，中文界面、示例媒体网站数据，未登录。",
+  "scene": "网站运营 / 查询流量与访问来源",
+  "pageType": "网站分析报表面板",
+  "visual": [
+    "白底",
+    "窄侧栏",
+    "工具条",
+    "折线图",
+    "多列报表"
+  ],
+  "component": "报表全局日期选择器",
+  "interaction": [
+    "点击",
+    "浮层",
+    "关闭"
+  ],
+  "composition": "左侧按访客、行为、获客等问题划分报表，内容区上方把站点、报表日期、访问分群排成一行。下方的实时访问、访客趋势与地图共享时间范围。",
+  "action": "点击工具栏的当前日期，展开日期与周期控件；点击外部关闭。",
+  "before": "多个报表同时可见，日期只占工具栏中的一小段。",
+  "after": "日历浮层锚定在日期控件旁，保留周边报表作对照。",
+  "restored": "点击浮层外回到原报表；日期未被更改。",
+  "transfer": "运营同事需要让访问量、来源和地理分布使用同一统计周期时，将日期放在整组报表的上方。",
+  "boundary": "实时告警和批次报表可能有不同的刷新周期，跨卡片筛选需标明每张报表的时间含义。",
+  "prompt": "你想保留整套运营报表布局，还是只保留能同时控制多张报表的日期选择器？",
+  "overviewCaption": "从概览进入详细访问日志，逐条查看访问来源和浏览行为。",
+  "crop": {
+    "x": 280,
+    "y": 95,
+    "width": 1000,
+    "height": 690
+  },
+  "category": "互联网工作台",
+  "browser": "Microsoft Edge 158（Chromium，zh-CN）",
+  "viewport": "1440 × 900，DPR 1",
+  "recordedReview": {
+    "style": "留整页",
+    "check": "待核",
+    "note": ""
+  },
+  "reviewSource": {
+    "type": "用户填写的观察册表单",
+    "file": "../user-review.json",
+    "exportedAt": "2026-12-02T07:34:37.721Z"
+  },
+  "reviewScope": "整页参考，网站运营工作台的报表总览、日期选择和访问日志。",
+  "status": "留整页",
+  "number": 9,
+  "captureDate": "2026-12-02",
+  "resource": "原站实拍"
+}

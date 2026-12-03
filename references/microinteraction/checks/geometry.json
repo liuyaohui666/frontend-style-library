@@ -1,0 +1,69 @@
+{
+  "sameRestEndpointsInThreeModes": true,
+  "longContentResize": [
+    {
+      "width": 390,
+      "height": 417.81,
+      "gapToNextPx": 0,
+      "lastFieldWithin": true
+    },
+    {
+      "width": 320,
+      "height": 510.19,
+      "gapToNextPx": 0,
+      "lastFieldWithin": true
+    },
+    {
+      "width": 650,
+      "height": 394.72,
+      "gapToNextPx": 0,
+      "lastFieldWithin": true
+    }
+  ],
+  "backdropClickReturnsFocus": true,
+  "liveReducedMotion": true,
+  "playback": [
+    {
+      "clip": "cases/button/normal.webm",
+      "rate": 1,
+      "seconds": 3.08,
+      "elapsedMs": 3091,
+      "decoded": 77
+    },
+    {
+      "clip": "cases/switch/normal.webm",
+      "rate": 1,
+      "seconds": 2.56,
+      "elapsedMs": 2766,
+      "decoded": 64
+    },
+    {
+      "clip": "cases/menu/normal.mp4",
+      "rate": 1,
+      "seconds": 2.133333,
+      "elapsedMs": 2276,
+      "decoded": 64
+    },
+    {
+      "clip": "cases/dialog/normal.mp4",
+      "rate": 1,
+      "seconds": 4.4,
+      "elapsedMs": 4527,
+      "decoded": 132
+    },
+    {
+      "clip": "cases/tabs/normal.webm",
+      "rate": 1,
+      "seconds": 2.52,
+      "elapsedMs": 2532,
+      "decoded": 63
+    },
+    {
+      "clip": "cases/disclosure/normal.mp4",
+      "rate": 1,
+      "seconds": 3.466667,
+      "elapsedMs": 3523,
+      "decoded": 104
+    }
+  ]
+}

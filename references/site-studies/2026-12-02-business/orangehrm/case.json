@@ -1,0 +1,51 @@
+{
+  "category": "公司管理系统",
+  "browser": "Microsoft Edge 158（桌面）",
+  "viewport": "1440 × 900，DPR 1",
+  "crop": "桌面完整视口，三帧保留相同取景。",
+  "date": "2026-12-02",
+  "status": "专项保留",
+  "id": "orangehrm",
+  "name": "OrangeHRM",
+  "url": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList",
+  "entryUrl": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+  "access": "官方公开人事管理演示。使用登录框上方公开展示的演示账号，进入 Dashboard 后选择 PIM → Employee List。",
+  "scene": "人事管理／员工查询",
+  "pageType": "人事后台／员工名册",
+  "visual": [
+    "橙色模块导航",
+    "双行筛选表单",
+    "浅灰表头"
+  ],
+  "component": "员工名册的可收起筛选区",
+  "interaction": [
+    "点击折叠",
+    "表格上移",
+    "点击复原"
+  ],
+  "composition": "左列按人事模块导航。员工名册把查询条件和表格分成上下两块，表头、结果数、行操作都与结果放在一起。",
+  "action": "在 PIM → Employee List 点击 Employee Information 右端的上箭头；再点同一位置的下箭头。",
+  "before": "员工姓名、编号、雇用状态、主管等条件分两行；表格从屏幕下半部开始。",
+  "after": "条件和搜索按钮一起收起，标题条仍在；结果区上移，同一屏能看到更多员工。",
+  "restored": "再次展开后，原字段、当前员工范围选项和 Search 按钮回到原位。",
+  "transfer": "人事、供应商、设备台账需要多个查询条件时，可以在查找后收起整组条件，把高度让给结果。",
+  "boundary": "字段很少的短列表无需额外折叠。若允许用户带条件收起，宜在标题旁提示当前生效的条件数量。",
+  "prompt": "员工名册是否值得借用「筛选后收起、列表上移」这一个组件？",
+  "overviewCaption": "登录后的 Dashboard 将待办、快速入口和人员分布放在独立模块。",
+  "contextUrl": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList",
+  "overviewUrl": "https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index",
+  "recordedReview": {
+    "style": "专项保留",
+    "check": "待核",
+    "note": "可作为工作台一种方向参考，但整体不是很完美"
+  },
+  "reviewSource": {
+    "type": "用户填写的观察册表单",
+    "file": "../user-review.json",
+    "exportedAt": "2026-12-02T07:34:37.721Z"
+  },
+  "reviewScope": "工作台方向之一。案例保留作参考，用户对整体完成度有保留。",
+  "number": 6,
+  "captureDate": "2026-12-02",
+  "resource": "原站实拍"
+}

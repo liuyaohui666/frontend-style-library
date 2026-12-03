@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>箱号复核台</title>
+<style>
+* { box-sizing: border-box }
+body { margin: 0; background: #f6f6ef; color: #162c27; font: 16px/1.5 "Microsoft YaHei",sans-serif }
+main { max-width: 850px; padding: 48px 28px; margin: auto }
+header, .history { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap }
+header { border-bottom: 3px solid #264d42; padding-bottom: 12px }
+h1 { font-size: clamp(28px, 5vw, 39px); letter-spacing: -.04em; margin: 0 }
+h2 { margin: 0; font-size: 21px }
+header small, time, #empty, th { color: #53645c }
+form { margin: 38px 0 32px }
+label { display: block; font-weight: 700; margin-bottom: 8px }
+.entry { display: flex; align-items: stretch; gap: 8px }
+input { min-width: 0; width: 100%; background: #fff; font: 20px/1.4 Consolas,monospace; border: 1px solid #6a7c72; border-radius: 4px; padding: 12px }
+button { font: inherit; color: #193d31; background: transparent; border: 1px solid #a7b5ad; border-radius: 4px; cursor: pointer; padding: 9px 15px; white-space: nowrap }
+button[type="submit"] { background: #244f40; border-color: #244f40; color: white; font-weight: 700; padding-inline: 23px }
+button:disabled { opacity: .55; cursor: default }
+:focus-visible { outline: 3px solid #147d99; outline-offset: 2px }
+#notice { overflow-wrap:anywhere; margin: 8px 0 0; min-height: 1.6em; color: #345c4c }
+#notice.error { color: #8c3815; font-weight: 700 }
+.history { border-bottom: 1px solid #afbdb2; padding-bottom: 10px }
+h2 small { font-size: 14px; font-weight: 500; margin-inline-start: 10px }
+table { width: 100%; border-collapse: collapse; table-layout: fixed }
+td, th { text-align: left; padding: 12px 4px; border-bottom: 1px solid #d4dbd1 }
+th { font-size: 13px; font-weight: 500 }
+th:last-child, td:last-child { width: 100px; text-align: right }
+td { font: 17px/1.5 Consolas,monospace; overflow-wrap: anywhere }
+#empty { margin: 16px 4px }
+@media(max-width: 480px) { main { padding: 26px 16px } form { margin: 24px 0 } }
+</style>
+<main>
+  <header><h1>箱号复核台</h1><small>本次作业 · 刷新清空</small></header>
+  <form novalidate>
+    <label for="box">箱号</label>
+    <div class="entry"><input id="box" placeholder="扫描或输入箱号" autocomplete="off" spellcheck="false" autofocus aria-describedby="notice"><button type="submit">登记 ↵</button></div>
+    <p id="notice" role="status" aria-live="polite">回车登记，随后可直接输入下一箱。</p>
+  </form>
+  <section aria-labelledby="list-title">
+    <div class="history"><h2 id="list-title">最近登记 <small>累计 <b id="total">0</b> 箱</small></h2><button type="button" id="undo" disabled>撤回最近一笔</button></div>
+    <table><thead><tr><th scope="col">箱号</th><th scope="col">登记时间</th></tr></thead><tbody></tbody></table>
+    <p id="empty">还没有登记记录。</p>
+  </section>
+</main>
+<script>
+const field = document.querySelector('#box');
+const notice = document.querySelector('#notice');
+const undo = document.querySelector('#undo');
+const records = [];
+const recorded = new Map();
+const clock = new Intl.DateTimeFormat('zh-CN', {hour:'2-digit', minute:'2-digit', second:'2-digit', hour12:false});
+function announce(message, error = false) {
+  notice.textContent = message;
+  notice.classList.toggle('error', error);
+  field.setAttribute('aria-invalid', String(error));
+  field.focus();
+}
+function updateCount() {
+  document.querySelector('#total').textContent = records.length;
+  document.querySelector('#empty').hidden = records.length > 0;
+  undo.disabled = records.length === 0;
+}
+document.querySelector('form').addEventListener('submit', event => {
+  event.preventDefault();
+  const id = field.value.trim();
+  const previous = recorded.get(id);
+  if (!id) { announce('请先输入箱号。', true); return; }
+  if (previous) {
+    announce(id + ' 已于 ' + previous.time + ' 登记，本次未计入。', true);
+    field.select();
+    return;
+  }
+  const time = clock.format(new Date());
+  const row = document.createElement('tr');
+  row.insertCell().textContent = id;
+  row.insertCell().textContent = time;
+  document.querySelector('tbody').prepend(row);
+  const record = {id, time, row};
+  records.push(record);
+  recorded.set(id, record);
+  field.value = '';
+  updateCount();
+  announce('已登记 ' + id + '。');
+});
+undo.addEventListener('click', () => {
+  const last = records.pop();
+  if (!last) return;
+  recorded.delete(last.id);
+  last.row.remove();
+  updateCount();
+  announce('已撤回 ' + last.id + '。');
+});
+</script>
+</html>
